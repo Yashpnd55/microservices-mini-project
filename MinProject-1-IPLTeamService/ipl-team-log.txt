@@ -1,0 +1,917 @@
+2025-10-17T15:45:03.465+05:30  INFO 15764 --- [IPLTeamService] [main] c.s.MinProject1IplTeamServiceApplication : Starting MinProject1IplTeamServiceApplication using Java 17.0.6 with PID 15764 (C:\Microservices Workspace\MinProject-1-IPLTeamService\target\classes started by Y7335720 in C:\Microservices Workspace\MinProject-1-IPLTeamService)
+2025-10-17T15:45:03.473+05:30  INFO 15764 --- [IPLTeamService] [main] c.s.MinProject1IplTeamServiceApplication : No active profile set, falling back to 1 default profile: "default"
+2025-10-17T15:45:03.516+05:30  INFO 15764 --- [IPLTeamService] [main] o.s.c.c.c.ConfigServerConfigDataLoader   : Fetching config from server at : http://localhost:8888
+2025-10-17T15:45:03.516+05:30  INFO 15764 --- [IPLTeamService] [main] o.s.c.c.c.ConfigServerConfigDataLoader   : Located environment: name=IPLTeamService, profiles=[default], label=null, version=f11cc85f9250f058e48397802ed16b3f04698179, state=
+2025-10-17T15:45:04.282+05:30  INFO 15764 --- [IPLTeamService] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-10-17T15:45:04.394+05:30  INFO 15764 --- [IPLTeamService] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 103 ms. Found 1 JPA repository interface.
+2025-10-17T15:45:04.523+05:30  INFO 15764 --- [IPLTeamService] [main] o.s.cloud.context.scope.GenericScope     : BeanFactory id=1d560ee3-ce5c-3410-bdc5-a0f4ef8f7fa7
+2025-10-17T15:45:04.814+05:30  INFO 15764 --- [IPLTeamService] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8081 (http)
+2025-10-17T15:45:04.826+05:30  INFO 15764 --- [IPLTeamService] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-10-17T15:45:04.827+05:30  INFO 15764 --- [IPLTeamService] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.46]
+2025-10-17T15:45:04.885+05:30  INFO 15764 --- [IPLTeamService] [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-10-17T15:45:04.886+05:30  INFO 15764 --- [IPLTeamService] [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1367 ms
+2025-10-17T15:45:05.192+05:30  INFO 15764 --- [IPLTeamService] [main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-10-17T15:45:05.251+05:30  INFO 15764 --- [IPLTeamService] [main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.6.29.Final
+2025-10-17T15:45:05.289+05:30  INFO 15764 --- [IPLTeamService] [main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2025-10-17T15:45:05.558+05:30  INFO 15764 --- [IPLTeamService] [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-10-17T15:45:05.588+05:30  INFO 15764 --- [IPLTeamService] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2025-10-17T15:45:05.818+05:30  INFO 15764 --- [IPLTeamService] [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@7c59cf66
+2025-10-17T15:45:05.820+05:30  INFO 15764 --- [IPLTeamService] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2025-10-17T15:45:05.871+05:30  WARN 15764 --- [IPLTeamService] [main] org.hibernate.orm.deprecation            : HHH90000025: MySQL8Dialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2025-10-17T15:45:05.872+05:30  WARN 15764 --- [IPLTeamService] [main] org.hibernate.orm.deprecation            : HHH90000026: MySQL8Dialect has been deprecated; use org.hibernate.dialect.MySQLDialect instead
+2025-10-17T15:45:05.887+05:30  INFO 15764 --- [IPLTeamService] [main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 8.0
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2025-10-17T15:45:06.594+05:30  INFO 15764 --- [IPLTeamService] [main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-10-17T15:45:06.654+05:30  INFO 15764 --- [IPLTeamService] [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-10-17T15:45:06.918+05:30  WARN 15764 --- [IPLTeamService] [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-10-17T15:45:07.921+05:30  INFO 15764 --- [IPLTeamService] [main] DiscoveryClientOptionalArgsConfiguration : Eureka HTTP Client uses RestTemplate.
+2025-10-17T15:45:07.949+05:30  WARN 15764 --- [IPLTeamService] [main] iguration$LoadBalancerCaffeineWarnLogger : Spring Cloud LoadBalancer is currently working with the default cache. While this cache implementation is useful for development and tests, it's recommended to use Caffeine cache in production.You can switch to using Caffeine cache, by adding it and org.springframework.cache.caffeine.CaffeineCacheManager to the classpath.
+2025-10-17T15:45:07.954+05:30  INFO 15764 --- [IPLTeamService] [main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 17 endpoints beneath base path '/actuator'
+2025-10-17T15:45:08.038+05:30  INFO 15764 --- [IPLTeamService] [main] o.s.c.n.eureka.InstanceInfoFactory       : Setting initial instance status as: STARTING
+2025-10-17T15:45:08.058+05:30  INFO 15764 --- [IPLTeamService] [main] com.netflix.discovery.DiscoveryClient    : Initializing Eureka in region us-east-1
+2025-10-17T15:45:08.062+05:30  INFO 15764 --- [IPLTeamService] [main] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2025-10-17T15:45:08.070+05:30  INFO 15764 --- [IPLTeamService] [main] com.netflix.discovery.DiscoveryClient    : Disable delta property : false
+2025-10-17T15:45:08.070+05:30  INFO 15764 --- [IPLTeamService] [main] com.netflix.discovery.DiscoveryClient    : Single vip registry refresh property : null
+2025-10-17T15:45:08.070+05:30  INFO 15764 --- [IPLTeamService] [main] com.netflix.discovery.DiscoveryClient    : Force full registry fetch : false
+2025-10-17T15:45:08.070+05:30  INFO 15764 --- [IPLTeamService] [main] com.netflix.discovery.DiscoveryClient    : Application is null : false
+2025-10-17T15:45:08.070+05:30  INFO 15764 --- [IPLTeamService] [main] com.netflix.discovery.DiscoveryClient    : Registered Applications size is zero : true
+2025-10-17T15:45:08.070+05:30  INFO 15764 --- [IPLTeamService] [main] com.netflix.discovery.DiscoveryClient    : Application version is -1: true
+2025-10-17T15:45:08.070+05:30  INFO 15764 --- [IPLTeamService] [main] com.netflix.discovery.DiscoveryClient    : Getting all instance registry info from the eureka server
+2025-10-17T15:45:08.288+05:30  INFO 15764 --- [IPLTeamService] [main] com.netflix.discovery.DiscoveryClient    : The response status is 200
+2025-10-17T15:45:08.290+05:30  INFO 15764 --- [IPLTeamService] [main] com.netflix.discovery.DiscoveryClient    : Starting heartbeat executor: renew interval is: 30
+2025-10-17T15:45:08.292+05:30  INFO 15764 --- [IPLTeamService] [main] c.n.discovery.InstanceInfoReplicator     : InstanceInfoReplicator onDemand update allowed rate per min is 4
+2025-10-17T15:45:08.293+05:30  INFO 15764 --- [IPLTeamService] [main] com.netflix.discovery.DiscoveryClient    : Discovery Client initialized at timestamp 1760696108293 with initial instances count: 0
+2025-10-17T15:45:08.295+05:30  INFO 15764 --- [IPLTeamService] [main] o.s.c.n.e.s.EurekaServiceRegistry        : Registering application IPLTEAMSERVICE with eureka with status UP
+2025-10-17T15:45:08.296+05:30  INFO 15764 --- [IPLTeamService] [main] com.netflix.discovery.DiscoveryClient    : Saw local status change event StatusChangeEvent [timestamp=1760696108296, current=UP, previous=STARTING]
+2025-10-17T15:45:08.298+05:30  INFO 15764 --- [IPLTeamService] [DiscoveryClient-InstanceInfoReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_IPLTEAMSERVICE/IPLTeamService:c93a5be422ff73ae6cc5b64d8418aea4: registering service...
+2025-10-17T15:45:08.330+05:30  INFO 15764 --- [IPLTeamService] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8081 (http) with context path '/'
+2025-10-17T15:45:08.331+05:30  INFO 15764 --- [IPLTeamService] [main] .s.c.n.e.s.EurekaAutoServiceRegistration : Updating port to 8081
+2025-10-17T15:45:08.400+05:30  INFO 15764 --- [IPLTeamService] [DiscoveryClient-InstanceInfoReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_IPLTEAMSERVICE/IPLTeamService:c93a5be422ff73ae6cc5b64d8418aea4 - registration status: 204
+2025-10-17T15:45:08.599+05:30  INFO 15764 --- [IPLTeamService] [main] c.s.MinProject1IplTeamServiceApplication : Started MinProject1IplTeamServiceApplication in 7.018 seconds (process running for 7.737)
+2025-10-17T15:45:08.610+05:30  INFO 15764 --- [IPLTeamService] [main] c.s.MinProject1IplTeamServiceApplication : end of main()
+2025-10-17T15:45:08.936+05:30  INFO 15764 --- [IPLTeamService] [registrationTask1] .c.b.a.c.r.DefaultApplicationRegistrator : Application registered itself as 0b6377b94b87
+2025-10-17T15:45:09.216+05:30  INFO 15764 --- [IPLTeamService] [RMI TCP Connection(3)-127.0.0.1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-10-17T15:45:09.217+05:30  INFO 15764 --- [IPLTeamService] [RMI TCP Connection(3)-127.0.0.1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2025-10-17T15:45:09.218+05:30  INFO 15764 --- [IPLTeamService] [RMI TCP Connection(3)-127.0.0.1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
+2025-10-17T15:45:38.294+05:30  INFO 15764 --- [IPLTeamService] [DiscoveryClient-CacheRefreshExecutor-%d] com.netflix.discovery.DiscoveryClient    : Disable delta property : false
+2025-10-17T15:45:38.294+05:30  INFO 15764 --- [IPLTeamService] [DiscoveryClient-CacheRefreshExecutor-%d] com.netflix.discovery.DiscoveryClient    : Single vip registry refresh property : null
+2025-10-17T15:45:38.294+05:30  INFO 15764 --- [IPLTeamService] [DiscoveryClient-CacheRefreshExecutor-%d] com.netflix.discovery.DiscoveryClient    : Force full registry fetch : false
+2025-10-17T15:45:38.294+05:30  INFO 15764 --- [IPLTeamService] [DiscoveryClient-CacheRefreshExecutor-%d] com.netflix.discovery.DiscoveryClient    : Application is null : false
+2025-10-17T15:45:38.294+05:30  INFO 15764 --- [IPLTeamService] [DiscoveryClient-CacheRefreshExecutor-%d] com.netflix.discovery.DiscoveryClient    : Registered Applications size is zero : true
+2025-10-17T15:45:38.295+05:30  INFO 15764 --- [IPLTeamService] [DiscoveryClient-CacheRefreshExecutor-%d] com.netflix.discovery.DiscoveryClient    : Application version is -1: false
+2025-10-17T15:45:38.295+05:30  INFO 15764 --- [IPLTeamService] [DiscoveryClient-CacheRefreshExecutor-%d] com.netflix.discovery.DiscoveryClient    : Getting all instance registry info from the eureka server
+2025-10-17T15:45:38.306+05:30  INFO 15764 --- [IPLTeamService] [DiscoveryClient-CacheRefreshExecutor-%d] com.netflix.discovery.DiscoveryClient    : The response status is 200
+2025-10-17T15:48:24.345+05:30  INFO 15764 --- [IPLTeamService] [http-nio-8081-exec-1] com.sg.controller.TeamController         : TeamController.findTeamById()
+2025-10-17T15:48:33.377+05:30  INFO 15764 --- [IPLTeamService] [http-nio-8081-exec-2] com.sg.controller.TeamController         : TeamController.findTeamById()
+2025-10-17T15:48:47.796+05:30  INFO 15764 --- [IPLTeamService] [RMI TCP Connection(8)-127.0.0.1] inMXBeanRegistrar$SpringApplicationAdmin : Application shutdown requested.
+2025-10-17T15:48:47.798+05:30  INFO 15764 --- [IPLTeamService] [RMI TCP Connection(8)-127.0.0.1] o.s.c.n.e.s.EurekaServiceRegistry        : Unregistering application IPLTEAMSERVICE with eureka with status DOWN
+2025-10-17T15:48:47.798+05:30  INFO 15764 --- [IPLTeamService] [RMI TCP Connection(8)-127.0.0.1] com.netflix.discovery.DiscoveryClient    : Saw local status change event StatusChangeEvent [timestamp=1760696327798, current=DOWN, previous=UP]
+2025-10-17T15:48:47.798+05:30  INFO 15764 --- [IPLTeamService] [DiscoveryClient-InstanceInfoReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_IPLTEAMSERVICE/IPLTeamService:c93a5be422ff73ae6cc5b64d8418aea4: registering service...
+2025-10-17T15:48:47.803+05:30  INFO 15764 --- [IPLTeamService] [RMI TCP Connection(8)-127.0.0.1] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
+2025-10-17T15:48:47.809+05:30  INFO 15764 --- [IPLTeamService] [DiscoveryClient-InstanceInfoReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_IPLTEAMSERVICE/IPLTeamService:c93a5be422ff73ae6cc5b64d8418aea4 - registration status: 204
+2025-10-17T15:48:47.946+05:30  INFO 15764 --- [IPLTeamService] [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete
+2025-10-17T15:48:47.967+05:30  INFO 15764 --- [IPLTeamService] [RMI TCP Connection(8)-127.0.0.1] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-10-17T15:48:47.972+05:30  INFO 15764 --- [IPLTeamService] [RMI TCP Connection(8)-127.0.0.1] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2025-10-17T15:48:47.988+05:30  INFO 15764 --- [IPLTeamService] [RMI TCP Connection(8)-127.0.0.1] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2025-10-17T15:48:47.990+05:30  INFO 15764 --- [IPLTeamService] [RMI TCP Connection(8)-127.0.0.1] com.netflix.discovery.DiscoveryClient    : Shutting down DiscoveryClient ...
+2025-10-17T15:48:50.998+05:30  INFO 15764 --- [IPLTeamService] [RMI TCP Connection(8)-127.0.0.1] com.netflix.discovery.DiscoveryClient    : Unregistering ...
+2025-10-17T15:48:51.006+05:30  INFO 15764 --- [IPLTeamService] [RMI TCP Connection(8)-127.0.0.1] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_IPLTEAMSERVICE/IPLTeamService:c93a5be422ff73ae6cc5b64d8418aea4 - deregister  status: 200
+2025-10-17T15:48:51.007+05:30  INFO 15764 --- [IPLTeamService] [RMI TCP Connection(8)-127.0.0.1] com.netflix.discovery.DiscoveryClient    : Completed shut down of DiscoveryClient
+2025-10-17T16:04:00.599+05:30  INFO 23972 --- [IPLTeamService] [main] c.s.MinProject1IplTeamServiceApplication : Starting MinProject1IplTeamServiceApplication using Java 17.0.6 with PID 23972 (C:\Microservices Workspace\MinProject-1-IPLTeamService\target\classes started by Y7335720 in C:\Microservices Workspace\MinProject-1-IPLTeamService)
+2025-10-17T16:04:00.601+05:30  INFO 23972 --- [IPLTeamService] [main] c.s.MinProject1IplTeamServiceApplication : No active profile set, falling back to 1 default profile: "default"
+2025-10-17T16:04:00.639+05:30  INFO 23972 --- [IPLTeamService] [main] o.s.c.c.c.ConfigServerConfigDataLoader   : Fetching config from server at : http://localhost:8888
+2025-10-17T16:04:00.639+05:30  INFO 23972 --- [IPLTeamService] [main] o.s.c.c.c.ConfigServerConfigDataLoader   : Located environment: name=IPLTeamService, profiles=[default], label=null, version=f11cc85f9250f058e48397802ed16b3f04698179, state=
+2025-10-17T16:04:01.420+05:30  INFO 23972 --- [IPLTeamService] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-10-17T16:04:01.534+05:30  INFO 23972 --- [IPLTeamService] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 106 ms. Found 1 JPA repository interface.
+2025-10-17T16:04:01.651+05:30  INFO 23972 --- [IPLTeamService] [main] o.s.cloud.context.scope.GenericScope     : BeanFactory id=1d560ee3-ce5c-3410-bdc5-a0f4ef8f7fa7
+2025-10-17T16:04:01.954+05:30  INFO 23972 --- [IPLTeamService] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8081 (http)
+2025-10-17T16:04:01.963+05:30  INFO 23972 --- [IPLTeamService] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-10-17T16:04:01.964+05:30  INFO 23972 --- [IPLTeamService] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.46]
+2025-10-17T16:04:02.031+05:30  INFO 23972 --- [IPLTeamService] [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-10-17T16:04:02.032+05:30  INFO 23972 --- [IPLTeamService] [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1392 ms
+2025-10-17T16:04:02.394+05:30  INFO 23972 --- [IPLTeamService] [main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-10-17T16:04:02.446+05:30  INFO 23972 --- [IPLTeamService] [main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.6.29.Final
+2025-10-17T16:04:02.486+05:30  INFO 23972 --- [IPLTeamService] [main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2025-10-17T16:04:02.861+05:30  INFO 23972 --- [IPLTeamService] [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-10-17T16:04:02.902+05:30  INFO 23972 --- [IPLTeamService] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2025-10-17T16:04:03.339+05:30  INFO 23972 --- [IPLTeamService] [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@5b8599c7
+2025-10-17T16:04:03.342+05:30  INFO 23972 --- [IPLTeamService] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2025-10-17T16:04:03.407+05:30  WARN 23972 --- [IPLTeamService] [main] org.hibernate.orm.deprecation            : HHH90000025: MySQL8Dialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2025-10-17T16:04:03.408+05:30  WARN 23972 --- [IPLTeamService] [main] org.hibernate.orm.deprecation            : HHH90000026: MySQL8Dialect has been deprecated; use org.hibernate.dialect.MySQLDialect instead
+2025-10-17T16:04:03.435+05:30  INFO 23972 --- [IPLTeamService] [main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 8.0
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2025-10-17T16:04:05.290+05:30  INFO 23972 --- [IPLTeamService] [main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-10-17T16:04:05.434+05:30  INFO 23972 --- [IPLTeamService] [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-10-17T16:04:06.064+05:30  WARN 23972 --- [IPLTeamService] [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-10-17T16:04:07.795+05:30  INFO 23972 --- [IPLTeamService] [main] DiscoveryClientOptionalArgsConfiguration : Eureka HTTP Client uses RestTemplate.
+2025-10-17T16:04:07.832+05:30  WARN 23972 --- [IPLTeamService] [main] iguration$LoadBalancerCaffeineWarnLogger : Spring Cloud LoadBalancer is currently working with the default cache. While this cache implementation is useful for development and tests, it's recommended to use Caffeine cache in production.You can switch to using Caffeine cache, by adding it and org.springframework.cache.caffeine.CaffeineCacheManager to the classpath.
+2025-10-17T16:04:07.841+05:30  INFO 23972 --- [IPLTeamService] [main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 17 endpoints beneath base path '/actuator'
+2025-10-17T16:04:07.973+05:30  INFO 23972 --- [IPLTeamService] [main] o.s.c.n.eureka.InstanceInfoFactory       : Setting initial instance status as: STARTING
+2025-10-17T16:04:08.001+05:30  INFO 23972 --- [IPLTeamService] [main] com.netflix.discovery.DiscoveryClient    : Initializing Eureka in region us-east-1
+2025-10-17T16:04:08.006+05:30  INFO 23972 --- [IPLTeamService] [main] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2025-10-17T16:04:08.017+05:30  INFO 23972 --- [IPLTeamService] [main] com.netflix.discovery.DiscoveryClient    : Disable delta property : false
+2025-10-17T16:04:08.018+05:30  INFO 23972 --- [IPLTeamService] [main] com.netflix.discovery.DiscoveryClient    : Single vip registry refresh property : null
+2025-10-17T16:04:08.018+05:30  INFO 23972 --- [IPLTeamService] [main] com.netflix.discovery.DiscoveryClient    : Force full registry fetch : false
+2025-10-17T16:04:08.018+05:30  INFO 23972 --- [IPLTeamService] [main] com.netflix.discovery.DiscoveryClient    : Application is null : false
+2025-10-17T16:04:08.018+05:30  INFO 23972 --- [IPLTeamService] [main] com.netflix.discovery.DiscoveryClient    : Registered Applications size is zero : true
+2025-10-17T16:04:08.018+05:30  INFO 23972 --- [IPLTeamService] [main] com.netflix.discovery.DiscoveryClient    : Application version is -1: true
+2025-10-17T16:04:08.019+05:30  INFO 23972 --- [IPLTeamService] [main] com.netflix.discovery.DiscoveryClient    : Getting all instance registry info from the eureka server
+2025-10-17T16:04:08.420+05:30  INFO 23972 --- [IPLTeamService] [main] com.netflix.discovery.DiscoveryClient    : The response status is 200
+2025-10-17T16:04:08.423+05:30  INFO 23972 --- [IPLTeamService] [main] com.netflix.discovery.DiscoveryClient    : Starting heartbeat executor: renew interval is: 30
+2025-10-17T16:04:08.427+05:30  INFO 23972 --- [IPLTeamService] [main] c.n.discovery.InstanceInfoReplicator     : InstanceInfoReplicator onDemand update allowed rate per min is 4
+2025-10-17T16:04:08.430+05:30  INFO 23972 --- [IPLTeamService] [main] com.netflix.discovery.DiscoveryClient    : Discovery Client initialized at timestamp 1760697248429 with initial instances count: 0
+2025-10-17T16:04:08.437+05:30  INFO 23972 --- [IPLTeamService] [main] o.s.c.n.e.s.EurekaServiceRegistry        : Registering application IPLTEAMSERVICE with eureka with status UP
+2025-10-17T16:04:08.438+05:30  INFO 23972 --- [IPLTeamService] [main] com.netflix.discovery.DiscoveryClient    : Saw local status change event StatusChangeEvent [timestamp=1760697248438, current=UP, previous=STARTING]
+2025-10-17T16:04:08.443+05:30  INFO 23972 --- [IPLTeamService] [DiscoveryClient-InstanceInfoReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_IPLTEAMSERVICE/IPLTeamService:e7ec3beb960231ebd63d8148c013bbd1: registering service...
+2025-10-17T16:04:08.486+05:30  INFO 23972 --- [IPLTeamService] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8081 (http) with context path '/'
+2025-10-17T16:04:08.488+05:30  INFO 23972 --- [IPLTeamService] [main] .s.c.n.e.s.EurekaAutoServiceRegistration : Updating port to 8081
+2025-10-17T16:04:08.632+05:30  INFO 23972 --- [IPLTeamService] [DiscoveryClient-InstanceInfoReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_IPLTEAMSERVICE/IPLTeamService:e7ec3beb960231ebd63d8148c013bbd1 - registration status: 204
+2025-10-17T16:04:08.993+05:30  INFO 23972 --- [IPLTeamService] [main] c.s.MinProject1IplTeamServiceApplication : Started MinProject1IplTeamServiceApplication in 10.256 seconds (process running for 10.984)
+2025-10-17T16:04:09.008+05:30  INFO 23972 --- [IPLTeamService] [main] c.s.MinProject1IplTeamServiceApplication : end of main()
+2025-10-17T16:04:09.664+05:30  INFO 23972 --- [IPLTeamService] [registrationTask1] .c.b.a.c.r.DefaultApplicationRegistrator : Application registered itself as 0b6377b94b87
+2025-10-17T16:04:09.697+05:30  INFO 23972 --- [IPLTeamService] [RMI TCP Connection(3)-127.0.0.1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-10-17T16:04:09.698+05:30  INFO 23972 --- [IPLTeamService] [RMI TCP Connection(3)-127.0.0.1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2025-10-17T16:04:09.705+05:30  INFO 23972 --- [IPLTeamService] [RMI TCP Connection(3)-127.0.0.1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 7 ms
+2025-10-17T16:04:38.426+05:30  INFO 23972 --- [IPLTeamService] [DiscoveryClient-CacheRefreshExecutor-%d] com.netflix.discovery.DiscoveryClient    : Disable delta property : false
+2025-10-17T16:04:38.426+05:30  INFO 23972 --- [IPLTeamService] [DiscoveryClient-CacheRefreshExecutor-%d] com.netflix.discovery.DiscoveryClient    : Single vip registry refresh property : null
+2025-10-17T16:04:38.426+05:30  INFO 23972 --- [IPLTeamService] [DiscoveryClient-CacheRefreshExecutor-%d] com.netflix.discovery.DiscoveryClient    : Force full registry fetch : false
+2025-10-17T16:04:38.427+05:30  INFO 23972 --- [IPLTeamService] [DiscoveryClient-CacheRefreshExecutor-%d] com.netflix.discovery.DiscoveryClient    : Application is null : false
+2025-10-17T16:04:38.427+05:30  INFO 23972 --- [IPLTeamService] [DiscoveryClient-CacheRefreshExecutor-%d] com.netflix.discovery.DiscoveryClient    : Registered Applications size is zero : true
+2025-10-17T16:04:38.427+05:30  INFO 23972 --- [IPLTeamService] [DiscoveryClient-CacheRefreshExecutor-%d] com.netflix.discovery.DiscoveryClient    : Application version is -1: false
+2025-10-17T16:04:38.427+05:30  INFO 23972 --- [IPLTeamService] [DiscoveryClient-CacheRefreshExecutor-%d] com.netflix.discovery.DiscoveryClient    : Getting all instance registry info from the eureka server
+2025-10-17T16:04:38.437+05:30  INFO 23972 --- [IPLTeamService] [DiscoveryClient-CacheRefreshExecutor-%d] com.netflix.discovery.DiscoveryClient    : The response status is 200
+2025-10-17T16:05:10.682+05:30  INFO 23972 --- [IPLTeamService] [http-nio-8081-exec-1] com.sg.controller.TeamController         : TeamController.findTeamById()
+2025-10-17T16:05:27.924+05:30  INFO 23972 --- [IPLTeamService] [RMI TCP Connection(6)-127.0.0.1] inMXBeanRegistrar$SpringApplicationAdmin : Application shutdown requested.
+2025-10-17T16:05:27.924+05:30  INFO 23972 --- [IPLTeamService] [RMI TCP Connection(6)-127.0.0.1] o.s.c.n.e.s.EurekaServiceRegistry        : Unregistering application IPLTEAMSERVICE with eureka with status DOWN
+2025-10-17T16:05:27.925+05:30  INFO 23972 --- [IPLTeamService] [RMI TCP Connection(6)-127.0.0.1] com.netflix.discovery.DiscoveryClient    : Saw local status change event StatusChangeEvent [timestamp=1760697327925, current=DOWN, previous=UP]
+2025-10-17T16:05:27.925+05:30  INFO 23972 --- [IPLTeamService] [DiscoveryClient-InstanceInfoReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_IPLTEAMSERVICE/IPLTeamService:e7ec3beb960231ebd63d8148c013bbd1: registering service...
+2025-10-17T16:05:27.930+05:30  INFO 23972 --- [IPLTeamService] [RMI TCP Connection(6)-127.0.0.1] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
+2025-10-17T16:05:27.934+05:30  INFO 23972 --- [IPLTeamService] [DiscoveryClient-InstanceInfoReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_IPLTEAMSERVICE/IPLTeamService:e7ec3beb960231ebd63d8148c013bbd1 - registration status: 204
+2025-10-17T16:05:27.993+05:30  INFO 23972 --- [IPLTeamService] [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete
+2025-10-17T16:05:28.001+05:30  INFO 23972 --- [IPLTeamService] [RMI TCP Connection(6)-127.0.0.1] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-10-17T16:05:28.003+05:30  INFO 23972 --- [IPLTeamService] [RMI TCP Connection(6)-127.0.0.1] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2025-10-17T16:05:28.012+05:30  INFO 23972 --- [IPLTeamService] [RMI TCP Connection(6)-127.0.0.1] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2025-10-17T16:05:28.013+05:30  INFO 23972 --- [IPLTeamService] [RMI TCP Connection(6)-127.0.0.1] com.netflix.discovery.DiscoveryClient    : Shutting down DiscoveryClient ...
+2025-10-17T16:05:31.016+05:30  INFO 23972 --- [IPLTeamService] [RMI TCP Connection(6)-127.0.0.1] com.netflix.discovery.DiscoveryClient    : Unregistering ...
+2025-10-17T16:05:31.026+05:30  INFO 23972 --- [IPLTeamService] [RMI TCP Connection(6)-127.0.0.1] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_IPLTEAMSERVICE/IPLTeamService:e7ec3beb960231ebd63d8148c013bbd1 - deregister  status: 200
+2025-10-17T16:05:31.026+05:30  INFO 23972 --- [IPLTeamService] [RMI TCP Connection(6)-127.0.0.1] com.netflix.discovery.DiscoveryClient    : Completed shut down of DiscoveryClient
+2025-10-17T16:12:48.930+05:30  INFO 22764 --- [IPLTeamService] [main] c.s.MinProject1IplTeamServiceApplication : Starting MinProject1IplTeamServiceApplication using Java 17.0.6 with PID 22764 (C:\Microservices Workspace\MinProject-1-IPLTeamService\target\classes started by Y7335720 in C:\Microservices Workspace\MinProject-1-IPLTeamService)
+2025-10-17T16:12:48.932+05:30  INFO 22764 --- [IPLTeamService] [main] c.s.MinProject1IplTeamServiceApplication : No active profile set, falling back to 1 default profile: "default"
+2025-10-17T16:12:48.975+05:30  INFO 22764 --- [IPLTeamService] [main] o.s.c.c.c.ConfigServerConfigDataLoader   : Fetching config from server at : http://localhost:8888
+2025-10-17T16:12:48.976+05:30  INFO 22764 --- [IPLTeamService] [main] o.s.c.c.c.ConfigServerConfigDataLoader   : Located environment: name=IPLTeamService, profiles=[default], label=null, version=f11cc85f9250f058e48397802ed16b3f04698179, state=
+2025-10-17T16:12:49.811+05:30  INFO 22764 --- [IPLTeamService] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-10-17T16:12:49.941+05:30  INFO 22764 --- [IPLTeamService] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 121 ms. Found 1 JPA repository interface.
+2025-10-17T16:12:50.079+05:30  INFO 22764 --- [IPLTeamService] [main] o.s.cloud.context.scope.GenericScope     : BeanFactory id=1d560ee3-ce5c-3410-bdc5-a0f4ef8f7fa7
+2025-10-17T16:12:50.372+05:30  INFO 22764 --- [IPLTeamService] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8081 (http)
+2025-10-17T16:12:50.382+05:30  INFO 22764 --- [IPLTeamService] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-10-17T16:12:50.382+05:30  INFO 22764 --- [IPLTeamService] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.46]
+2025-10-17T16:12:50.459+05:30  INFO 22764 --- [IPLTeamService] [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-10-17T16:12:50.461+05:30  INFO 22764 --- [IPLTeamService] [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1482 ms
+2025-10-17T16:12:50.759+05:30  INFO 22764 --- [IPLTeamService] [main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-10-17T16:12:50.799+05:30  INFO 22764 --- [IPLTeamService] [main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.6.29.Final
+2025-10-17T16:12:50.835+05:30  INFO 22764 --- [IPLTeamService] [main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2025-10-17T16:12:51.125+05:30  INFO 22764 --- [IPLTeamService] [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-10-17T16:12:51.171+05:30  INFO 22764 --- [IPLTeamService] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2025-10-17T16:12:51.440+05:30  INFO 22764 --- [IPLTeamService] [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@3e3bf77b
+2025-10-17T16:12:51.442+05:30  INFO 22764 --- [IPLTeamService] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2025-10-17T16:12:51.483+05:30  WARN 22764 --- [IPLTeamService] [main] org.hibernate.orm.deprecation            : HHH90000025: MySQL8Dialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2025-10-17T16:12:51.485+05:30  WARN 22764 --- [IPLTeamService] [main] org.hibernate.orm.deprecation            : HHH90000026: MySQL8Dialect has been deprecated; use org.hibernate.dialect.MySQLDialect instead
+2025-10-17T16:12:51.511+05:30  INFO 22764 --- [IPLTeamService] [main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 8.0
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2025-10-17T16:12:52.334+05:30  INFO 22764 --- [IPLTeamService] [main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-10-17T16:12:52.408+05:30  INFO 22764 --- [IPLTeamService] [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-10-17T16:12:52.712+05:30  WARN 22764 --- [IPLTeamService] [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-10-17T16:12:54.011+05:30  INFO 22764 --- [IPLTeamService] [main] DiscoveryClientOptionalArgsConfiguration : Eureka HTTP Client uses RestTemplate.
+2025-10-17T16:12:54.063+05:30  WARN 22764 --- [IPLTeamService] [main] iguration$LoadBalancerCaffeineWarnLogger : Spring Cloud LoadBalancer is currently working with the default cache. While this cache implementation is useful for development and tests, it's recommended to use Caffeine cache in production.You can switch to using Caffeine cache, by adding it and org.springframework.cache.caffeine.CaffeineCacheManager to the classpath.
+2025-10-17T16:12:54.072+05:30  INFO 22764 --- [IPLTeamService] [main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 17 endpoints beneath base path '/actuator'
+2025-10-17T16:12:54.244+05:30  INFO 22764 --- [IPLTeamService] [main] o.s.c.n.eureka.InstanceInfoFactory       : Setting initial instance status as: STARTING
+2025-10-17T16:12:54.281+05:30  INFO 22764 --- [IPLTeamService] [main] com.netflix.discovery.DiscoveryClient    : Initializing Eureka in region us-east-1
+2025-10-17T16:12:54.287+05:30  INFO 22764 --- [IPLTeamService] [main] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2025-10-17T16:12:54.301+05:30  INFO 22764 --- [IPLTeamService] [main] com.netflix.discovery.DiscoveryClient    : Disable delta property : false
+2025-10-17T16:12:54.301+05:30  INFO 22764 --- [IPLTeamService] [main] com.netflix.discovery.DiscoveryClient    : Single vip registry refresh property : null
+2025-10-17T16:12:54.302+05:30  INFO 22764 --- [IPLTeamService] [main] com.netflix.discovery.DiscoveryClient    : Force full registry fetch : false
+2025-10-17T16:12:54.302+05:30  INFO 22764 --- [IPLTeamService] [main] com.netflix.discovery.DiscoveryClient    : Application is null : false
+2025-10-17T16:12:54.302+05:30  INFO 22764 --- [IPLTeamService] [main] com.netflix.discovery.DiscoveryClient    : Registered Applications size is zero : true
+2025-10-17T16:12:54.302+05:30  INFO 22764 --- [IPLTeamService] [main] com.netflix.discovery.DiscoveryClient    : Application version is -1: true
+2025-10-17T16:12:54.302+05:30  INFO 22764 --- [IPLTeamService] [main] com.netflix.discovery.DiscoveryClient    : Getting all instance registry info from the eureka server
+2025-10-17T16:12:54.774+05:30  INFO 22764 --- [IPLTeamService] [main] com.netflix.discovery.DiscoveryClient    : The response status is 200
+2025-10-17T16:12:54.778+05:30  INFO 22764 --- [IPLTeamService] [main] com.netflix.discovery.DiscoveryClient    : Starting heartbeat executor: renew interval is: 30
+2025-10-17T16:12:54.782+05:30  INFO 22764 --- [IPLTeamService] [main] c.n.discovery.InstanceInfoReplicator     : InstanceInfoReplicator onDemand update allowed rate per min is 4
+2025-10-17T16:12:54.786+05:30  INFO 22764 --- [IPLTeamService] [main] com.netflix.discovery.DiscoveryClient    : Discovery Client initialized at timestamp 1760697774785 with initial instances count: 0
+2025-10-17T16:12:54.792+05:30  INFO 22764 --- [IPLTeamService] [main] o.s.c.n.e.s.EurekaServiceRegistry        : Registering application IPLTEAMSERVICE with eureka with status UP
+2025-10-17T16:12:54.794+05:30  INFO 22764 --- [IPLTeamService] [main] com.netflix.discovery.DiscoveryClient    : Saw local status change event StatusChangeEvent [timestamp=1760697774794, current=UP, previous=STARTING]
+2025-10-17T16:12:54.798+05:30  INFO 22764 --- [IPLTeamService] [DiscoveryClient-InstanceInfoReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_IPLTEAMSERVICE/IPLTeamService:41f36d0e965aed8b589ecd9a70c2e12a: registering service...
+2025-10-17T16:12:54.860+05:30  INFO 22764 --- [IPLTeamService] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8081 (http) with context path '/'
+2025-10-17T16:12:54.863+05:30  INFO 22764 --- [IPLTeamService] [main] .s.c.n.e.s.EurekaAutoServiceRegistration : Updating port to 8081
+2025-10-17T16:12:55.029+05:30  INFO 22764 --- [IPLTeamService] [DiscoveryClient-InstanceInfoReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_IPLTEAMSERVICE/IPLTeamService:41f36d0e965aed8b589ecd9a70c2e12a - registration status: 204
+2025-10-17T16:12:55.504+05:30  INFO 22764 --- [IPLTeamService] [main] c.s.MinProject1IplTeamServiceApplication : Started MinProject1IplTeamServiceApplication in 8.524 seconds (process running for 9.385)
+2025-10-17T16:12:55.521+05:30  INFO 22764 --- [IPLTeamService] [main] c.s.MinProject1IplTeamServiceApplication : end of main()
+2025-10-17T16:12:56.243+05:30  INFO 22764 --- [IPLTeamService] [RMI TCP Connection(3)-127.0.0.1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-10-17T16:12:56.244+05:30  INFO 22764 --- [IPLTeamService] [RMI TCP Connection(3)-127.0.0.1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2025-10-17T16:12:56.248+05:30  INFO 22764 --- [IPLTeamService] [RMI TCP Connection(3)-127.0.0.1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 4 ms
+2025-10-17T16:12:56.251+05:30  INFO 22764 --- [IPLTeamService] [registrationTask1] .c.b.a.c.r.DefaultApplicationRegistrator : Application registered itself as 0b6377b94b87
+2025-10-17T16:13:24.786+05:30  INFO 22764 --- [IPLTeamService] [DiscoveryClient-CacheRefreshExecutor-%d] com.netflix.discovery.DiscoveryClient    : Disable delta property : false
+2025-10-17T16:13:24.787+05:30  INFO 22764 --- [IPLTeamService] [DiscoveryClient-CacheRefreshExecutor-%d] com.netflix.discovery.DiscoveryClient    : Single vip registry refresh property : null
+2025-10-17T16:13:24.787+05:30  INFO 22764 --- [IPLTeamService] [DiscoveryClient-CacheRefreshExecutor-%d] com.netflix.discovery.DiscoveryClient    : Force full registry fetch : false
+2025-10-17T16:13:24.787+05:30  INFO 22764 --- [IPLTeamService] [DiscoveryClient-CacheRefreshExecutor-%d] com.netflix.discovery.DiscoveryClient    : Application is null : false
+2025-10-17T16:13:24.787+05:30  INFO 22764 --- [IPLTeamService] [DiscoveryClient-CacheRefreshExecutor-%d] com.netflix.discovery.DiscoveryClient    : Registered Applications size is zero : true
+2025-10-17T16:13:24.788+05:30  INFO 22764 --- [IPLTeamService] [DiscoveryClient-CacheRefreshExecutor-%d] com.netflix.discovery.DiscoveryClient    : Application version is -1: false
+2025-10-17T16:13:24.788+05:30  INFO 22764 --- [IPLTeamService] [DiscoveryClient-CacheRefreshExecutor-%d] com.netflix.discovery.DiscoveryClient    : Getting all instance registry info from the eureka server
+2025-10-17T16:13:24.804+05:30  INFO 22764 --- [IPLTeamService] [DiscoveryClient-CacheRefreshExecutor-%d] com.netflix.discovery.DiscoveryClient    : The response status is 200
+2025-10-17T16:14:02.246+05:30  INFO 22764 --- [IPLTeamService] [http-nio-8081-exec-1] com.sg.controller.TeamController         : TeamController.findTeamById()
+2025-10-17T16:14:12.786+05:30  INFO 22764 --- [IPLTeamService] [RMI TCP Connection(6)-127.0.0.1] inMXBeanRegistrar$SpringApplicationAdmin : Application shutdown requested.
+2025-10-17T16:14:12.788+05:30  INFO 22764 --- [IPLTeamService] [RMI TCP Connection(6)-127.0.0.1] o.s.c.n.e.s.EurekaServiceRegistry        : Unregistering application IPLTEAMSERVICE with eureka with status DOWN
+2025-10-17T16:14:12.788+05:30  INFO 22764 --- [IPLTeamService] [RMI TCP Connection(6)-127.0.0.1] com.netflix.discovery.DiscoveryClient    : Saw local status change event StatusChangeEvent [timestamp=1760697852788, current=DOWN, previous=UP]
+2025-10-17T16:14:12.788+05:30  INFO 22764 --- [IPLTeamService] [DiscoveryClient-InstanceInfoReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_IPLTEAMSERVICE/IPLTeamService:41f36d0e965aed8b589ecd9a70c2e12a: registering service...
+2025-10-17T16:14:12.791+05:30  INFO 22764 --- [IPLTeamService] [RMI TCP Connection(6)-127.0.0.1] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
+2025-10-17T16:14:12.798+05:30  INFO 22764 --- [IPLTeamService] [DiscoveryClient-InstanceInfoReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_IPLTEAMSERVICE/IPLTeamService:41f36d0e965aed8b589ecd9a70c2e12a - registration status: 204
+2025-10-17T16:14:12.877+05:30  INFO 22764 --- [IPLTeamService] [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete
+2025-10-17T16:14:12.888+05:30  INFO 22764 --- [IPLTeamService] [RMI TCP Connection(6)-127.0.0.1] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-10-17T16:14:12.891+05:30  INFO 22764 --- [IPLTeamService] [RMI TCP Connection(6)-127.0.0.1] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2025-10-17T16:14:12.900+05:30  INFO 22764 --- [IPLTeamService] [RMI TCP Connection(6)-127.0.0.1] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2025-10-17T16:14:12.901+05:30  INFO 22764 --- [IPLTeamService] [RMI TCP Connection(6)-127.0.0.1] com.netflix.discovery.DiscoveryClient    : Shutting down DiscoveryClient ...
+2025-10-17T16:14:15.915+05:30  INFO 22764 --- [IPLTeamService] [RMI TCP Connection(6)-127.0.0.1] com.netflix.discovery.DiscoveryClient    : Unregistering ...
+2025-10-17T16:14:15.925+05:30  INFO 22764 --- [IPLTeamService] [RMI TCP Connection(6)-127.0.0.1] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_IPLTEAMSERVICE/IPLTeamService:41f36d0e965aed8b589ecd9a70c2e12a - deregister  status: 200
+2025-10-17T16:14:15.925+05:30  INFO 22764 --- [IPLTeamService] [RMI TCP Connection(6)-127.0.0.1] com.netflix.discovery.DiscoveryClient    : Completed shut down of DiscoveryClient
+2025-10-17T16:23:22.022+05:30  INFO 17744 --- [IPLTeamService] [main] c.s.MinProject1IplTeamServiceApplication : Starting MinProject1IplTeamServiceApplication using Java 17.0.6 with PID 17744 (C:\Microservices Workspace\MinProject-1-IPLTeamService\target\classes started by Y7335720 in C:\Microservices Workspace\MinProject-1-IPLTeamService)
+2025-10-17T16:23:22.024+05:30  INFO 17744 --- [IPLTeamService] [main] c.s.MinProject1IplTeamServiceApplication : No active profile set, falling back to 1 default profile: "default"
+2025-10-17T16:23:22.074+05:30  INFO 17744 --- [IPLTeamService] [main] o.s.c.c.c.ConfigServerConfigDataLoader   : Fetching config from server at : http://localhost:8888
+2025-10-17T16:23:22.075+05:30  INFO 17744 --- [IPLTeamService] [main] o.s.c.c.c.ConfigServerConfigDataLoader   : Located environment: name=IPLTeamService, profiles=[default], label=null, version=f11cc85f9250f058e48397802ed16b3f04698179, state=
+2025-10-17T16:23:23.197+05:30  INFO 17744 --- [IPLTeamService] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-10-17T16:23:23.365+05:30  INFO 17744 --- [IPLTeamService] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 156 ms. Found 1 JPA repository interface.
+2025-10-17T16:23:23.574+05:30  INFO 17744 --- [IPLTeamService] [main] o.s.cloud.context.scope.GenericScope     : BeanFactory id=1d560ee3-ce5c-3410-bdc5-a0f4ef8f7fa7
+2025-10-17T16:23:24.034+05:30  INFO 17744 --- [IPLTeamService] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8081 (http)
+2025-10-17T16:23:24.051+05:30  INFO 17744 --- [IPLTeamService] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-10-17T16:23:24.052+05:30  INFO 17744 --- [IPLTeamService] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.46]
+2025-10-17T16:23:24.149+05:30  INFO 17744 --- [IPLTeamService] [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-10-17T16:23:24.150+05:30  INFO 17744 --- [IPLTeamService] [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 2072 ms
+2025-10-17T16:23:24.642+05:30  INFO 17744 --- [IPLTeamService] [main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-10-17T16:23:24.726+05:30  INFO 17744 --- [IPLTeamService] [main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.6.29.Final
+2025-10-17T16:23:24.792+05:30  INFO 17744 --- [IPLTeamService] [main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2025-10-17T16:23:25.127+05:30  INFO 17744 --- [IPLTeamService] [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-10-17T16:23:25.175+05:30  INFO 17744 --- [IPLTeamService] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2025-10-17T16:23:25.555+05:30  INFO 17744 --- [IPLTeamService] [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@5b8599c7
+2025-10-17T16:23:25.557+05:30  INFO 17744 --- [IPLTeamService] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2025-10-17T16:23:25.619+05:30  WARN 17744 --- [IPLTeamService] [main] org.hibernate.orm.deprecation            : HHH90000025: MySQL8Dialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2025-10-17T16:23:25.621+05:30  WARN 17744 --- [IPLTeamService] [main] org.hibernate.orm.deprecation            : HHH90000026: MySQL8Dialect has been deprecated; use org.hibernate.dialect.MySQLDialect instead
+2025-10-17T16:23:25.653+05:30  INFO 17744 --- [IPLTeamService] [main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 8.0
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2025-10-17T16:23:26.749+05:30  INFO 17744 --- [IPLTeamService] [main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-10-17T16:23:26.831+05:30  INFO 17744 --- [IPLTeamService] [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-10-17T16:23:27.245+05:30  WARN 17744 --- [IPLTeamService] [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-10-17T16:23:28.943+05:30  INFO 17744 --- [IPLTeamService] [main] DiscoveryClientOptionalArgsConfiguration : Eureka HTTP Client uses RestTemplate.
+2025-10-17T16:23:28.982+05:30  WARN 17744 --- [IPLTeamService] [main] iguration$LoadBalancerCaffeineWarnLogger : Spring Cloud LoadBalancer is currently working with the default cache. While this cache implementation is useful for development and tests, it's recommended to use Caffeine cache in production.You can switch to using Caffeine cache, by adding it and org.springframework.cache.caffeine.CaffeineCacheManager to the classpath.
+2025-10-17T16:23:28.995+05:30  INFO 17744 --- [IPLTeamService] [main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 17 endpoints beneath base path '/actuator'
+2025-10-17T16:23:29.113+05:30  INFO 17744 --- [IPLTeamService] [main] o.s.c.n.eureka.InstanceInfoFactory       : Setting initial instance status as: STARTING
+2025-10-17T16:23:29.144+05:30  INFO 17744 --- [IPLTeamService] [main] com.netflix.discovery.DiscoveryClient    : Initializing Eureka in region us-east-1
+2025-10-17T16:23:29.148+05:30  INFO 17744 --- [IPLTeamService] [main] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2025-10-17T16:23:29.159+05:30  INFO 17744 --- [IPLTeamService] [main] com.netflix.discovery.DiscoveryClient    : Disable delta property : false
+2025-10-17T16:23:29.159+05:30  INFO 17744 --- [IPLTeamService] [main] com.netflix.discovery.DiscoveryClient    : Single vip registry refresh property : null
+2025-10-17T16:23:29.159+05:30  INFO 17744 --- [IPLTeamService] [main] com.netflix.discovery.DiscoveryClient    : Force full registry fetch : false
+2025-10-17T16:23:29.159+05:30  INFO 17744 --- [IPLTeamService] [main] com.netflix.discovery.DiscoveryClient    : Application is null : false
+2025-10-17T16:23:29.159+05:30  INFO 17744 --- [IPLTeamService] [main] com.netflix.discovery.DiscoveryClient    : Registered Applications size is zero : true
+2025-10-17T16:23:29.159+05:30  INFO 17744 --- [IPLTeamService] [main] com.netflix.discovery.DiscoveryClient    : Application version is -1: true
+2025-10-17T16:23:29.159+05:30  INFO 17744 --- [IPLTeamService] [main] com.netflix.discovery.DiscoveryClient    : Getting all instance registry info from the eureka server
+2025-10-17T16:23:29.686+05:30  INFO 17744 --- [IPLTeamService] [main] com.netflix.discovery.DiscoveryClient    : The response status is 200
+2025-10-17T16:23:29.689+05:30  INFO 17744 --- [IPLTeamService] [main] com.netflix.discovery.DiscoveryClient    : Starting heartbeat executor: renew interval is: 30
+2025-10-17T16:23:29.694+05:30  INFO 17744 --- [IPLTeamService] [main] c.n.discovery.InstanceInfoReplicator     : InstanceInfoReplicator onDemand update allowed rate per min is 4
+2025-10-17T16:23:29.697+05:30  INFO 17744 --- [IPLTeamService] [main] com.netflix.discovery.DiscoveryClient    : Discovery Client initialized at timestamp 1760698409697 with initial instances count: 0
+2025-10-17T16:23:29.706+05:30  INFO 17744 --- [IPLTeamService] [main] o.s.c.n.e.s.EurekaServiceRegistry        : Registering application IPLTEAMSERVICE with eureka with status UP
+2025-10-17T16:23:29.708+05:30  INFO 17744 --- [IPLTeamService] [main] com.netflix.discovery.DiscoveryClient    : Saw local status change event StatusChangeEvent [timestamp=1760698409708, current=UP, previous=STARTING]
+2025-10-17T16:23:29.712+05:30  INFO 17744 --- [IPLTeamService] [DiscoveryClient-InstanceInfoReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_IPLTEAMSERVICE/IPLTeamService:292d8f76318df57cb1daf32b76bd6e41: registering service...
+2025-10-17T16:23:29.769+05:30  INFO 17744 --- [IPLTeamService] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8081 (http) with context path '/'
+2025-10-17T16:23:29.772+05:30  INFO 17744 --- [IPLTeamService] [main] .s.c.n.e.s.EurekaAutoServiceRegistration : Updating port to 8081
+2025-10-17T16:23:29.952+05:30  INFO 17744 --- [IPLTeamService] [DiscoveryClient-InstanceInfoReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_IPLTEAMSERVICE/IPLTeamService:292d8f76318df57cb1daf32b76bd6e41 - registration status: 204
+2025-10-17T16:23:30.391+05:30  INFO 17744 --- [IPLTeamService] [main] c.s.MinProject1IplTeamServiceApplication : Started MinProject1IplTeamServiceApplication in 10.754 seconds (process running for 12.715)
+2025-10-17T16:23:30.410+05:30  INFO 17744 --- [IPLTeamService] [main] c.s.MinProject1IplTeamServiceApplication : end of main()
+2025-10-17T16:23:30.883+05:30  INFO 17744 --- [IPLTeamService] [RMI TCP Connection(3)-127.0.0.1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-10-17T16:23:30.884+05:30  INFO 17744 --- [IPLTeamService] [RMI TCP Connection(3)-127.0.0.1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2025-10-17T16:23:30.888+05:30  INFO 17744 --- [IPLTeamService] [RMI TCP Connection(3)-127.0.0.1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 2 ms
+2025-10-17T16:23:31.128+05:30  INFO 17744 --- [IPLTeamService] [registrationTask1] .c.b.a.c.r.DefaultApplicationRegistrator : Application registered itself as 0b6377b94b87
+2025-10-17T16:23:59.704+05:30  INFO 17744 --- [IPLTeamService] [DiscoveryClient-CacheRefreshExecutor-%d] com.netflix.discovery.DiscoveryClient    : Disable delta property : false
+2025-10-17T16:23:59.704+05:30  INFO 17744 --- [IPLTeamService] [DiscoveryClient-CacheRefreshExecutor-%d] com.netflix.discovery.DiscoveryClient    : Single vip registry refresh property : null
+2025-10-17T16:23:59.704+05:30  INFO 17744 --- [IPLTeamService] [DiscoveryClient-CacheRefreshExecutor-%d] com.netflix.discovery.DiscoveryClient    : Force full registry fetch : false
+2025-10-17T16:23:59.704+05:30  INFO 17744 --- [IPLTeamService] [DiscoveryClient-CacheRefreshExecutor-%d] com.netflix.discovery.DiscoveryClient    : Application is null : false
+2025-10-17T16:23:59.704+05:30  INFO 17744 --- [IPLTeamService] [DiscoveryClient-CacheRefreshExecutor-%d] com.netflix.discovery.DiscoveryClient    : Registered Applications size is zero : true
+2025-10-17T16:23:59.705+05:30  INFO 17744 --- [IPLTeamService] [DiscoveryClient-CacheRefreshExecutor-%d] com.netflix.discovery.DiscoveryClient    : Application version is -1: false
+2025-10-17T16:23:59.706+05:30  INFO 17744 --- [IPLTeamService] [DiscoveryClient-CacheRefreshExecutor-%d] com.netflix.discovery.DiscoveryClient    : Getting all instance registry info from the eureka server
+2025-10-17T16:23:59.718+05:30  INFO 17744 --- [IPLTeamService] [DiscoveryClient-CacheRefreshExecutor-%d] com.netflix.discovery.DiscoveryClient    : The response status is 200
+2025-10-17T16:25:23.129+05:30  INFO 17744 --- [IPLTeamService] [http-nio-8081-exec-1] com.sg.controller.TeamController         : TeamController.findTeamById()
+2025-10-17T16:25:35.586+05:30  INFO 17744 --- [IPLTeamService] [RMI TCP Connection(8)-127.0.0.1] inMXBeanRegistrar$SpringApplicationAdmin : Application shutdown requested.
+2025-10-17T16:25:35.587+05:30  INFO 17744 --- [IPLTeamService] [RMI TCP Connection(8)-127.0.0.1] o.s.c.n.e.s.EurekaServiceRegistry        : Unregistering application IPLTEAMSERVICE with eureka with status DOWN
+2025-10-17T16:25:35.588+05:30  INFO 17744 --- [IPLTeamService] [RMI TCP Connection(8)-127.0.0.1] com.netflix.discovery.DiscoveryClient    : Saw local status change event StatusChangeEvent [timestamp=1760698535587, current=DOWN, previous=UP]
+2025-10-17T16:25:35.588+05:30  INFO 17744 --- [IPLTeamService] [DiscoveryClient-InstanceInfoReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_IPLTEAMSERVICE/IPLTeamService:292d8f76318df57cb1daf32b76bd6e41: registering service...
+2025-10-17T16:25:35.590+05:30  INFO 17744 --- [IPLTeamService] [RMI TCP Connection(8)-127.0.0.1] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
+2025-10-17T16:25:35.596+05:30  INFO 17744 --- [IPLTeamService] [DiscoveryClient-InstanceInfoReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_IPLTEAMSERVICE/IPLTeamService:292d8f76318df57cb1daf32b76bd6e41 - registration status: 204
+2025-10-17T16:25:35.654+05:30  INFO 17744 --- [IPLTeamService] [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete
+2025-10-17T16:25:35.664+05:30  INFO 17744 --- [IPLTeamService] [RMI TCP Connection(8)-127.0.0.1] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-10-17T16:25:35.666+05:30  INFO 17744 --- [IPLTeamService] [RMI TCP Connection(8)-127.0.0.1] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2025-10-17T16:25:35.678+05:30  INFO 17744 --- [IPLTeamService] [RMI TCP Connection(8)-127.0.0.1] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2025-10-17T16:25:35.679+05:30  INFO 17744 --- [IPLTeamService] [RMI TCP Connection(8)-127.0.0.1] com.netflix.discovery.DiscoveryClient    : Shutting down DiscoveryClient ...
+2025-10-17T16:25:38.691+05:30  INFO 17744 --- [IPLTeamService] [RMI TCP Connection(8)-127.0.0.1] com.netflix.discovery.DiscoveryClient    : Unregistering ...
+2025-10-17T16:25:38.700+05:30  INFO 17744 --- [IPLTeamService] [RMI TCP Connection(8)-127.0.0.1] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_IPLTEAMSERVICE/IPLTeamService:292d8f76318df57cb1daf32b76bd6e41 - deregister  status: 200
+2025-10-17T16:25:38.701+05:30  INFO 17744 --- [IPLTeamService] [RMI TCP Connection(8)-127.0.0.1] com.netflix.discovery.DiscoveryClient    : Completed shut down of DiscoveryClient
+2025-10-17T17:07:52.393+05:30  INFO 3144 --- [IPLTeamService] [main] c.s.MinProject1IplTeamServiceApplication : Starting MinProject1IplTeamServiceApplication using Java 17.0.6 with PID 3144 (C:\Microservices Workspace\MinProject-1-IPLTeamService\target\classes started by Y7335720 in C:\Microservices Workspace\MinProject-1-IPLTeamService)
+2025-10-17T17:07:52.395+05:30  INFO 3144 --- [IPLTeamService] [main] c.s.MinProject1IplTeamServiceApplication : No active profile set, falling back to 1 default profile: "default"
+2025-10-17T17:07:52.431+05:30  INFO 3144 --- [IPLTeamService] [main] o.s.c.c.c.ConfigServerConfigDataLoader   : Fetching config from server at : http://localhost:8888
+2025-10-17T17:07:52.431+05:30  INFO 3144 --- [IPLTeamService] [main] o.s.c.c.c.ConfigServerConfigDataLoader   : Located environment: name=IPLTeamService, profiles=[default], label=null, version=f11cc85f9250f058e48397802ed16b3f04698179, state=
+2025-10-17T17:07:53.268+05:30  INFO 3144 --- [IPLTeamService] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-10-17T17:07:53.394+05:30  INFO 3144 --- [IPLTeamService] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 118 ms. Found 1 JPA repository interface.
+2025-10-17T17:07:53.549+05:30  INFO 3144 --- [IPLTeamService] [main] o.s.cloud.context.scope.GenericScope     : BeanFactory id=1d560ee3-ce5c-3410-bdc5-a0f4ef8f7fa7
+2025-10-17T17:07:53.886+05:30  INFO 3144 --- [IPLTeamService] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8081 (http)
+2025-10-17T17:07:53.899+05:30  INFO 3144 --- [IPLTeamService] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-10-17T17:07:53.900+05:30  INFO 3144 --- [IPLTeamService] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.46]
+2025-10-17T17:07:53.976+05:30  INFO 3144 --- [IPLTeamService] [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-10-17T17:07:53.978+05:30  INFO 3144 --- [IPLTeamService] [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1543 ms
+2025-10-17T17:07:54.363+05:30  INFO 3144 --- [IPLTeamService] [main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-10-17T17:07:54.411+05:30  INFO 3144 --- [IPLTeamService] [main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.6.29.Final
+2025-10-17T17:07:54.448+05:30  INFO 3144 --- [IPLTeamService] [main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2025-10-17T17:07:54.753+05:30  INFO 3144 --- [IPLTeamService] [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-10-17T17:07:54.789+05:30  INFO 3144 --- [IPLTeamService] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2025-10-17T17:07:55.114+05:30  INFO 3144 --- [IPLTeamService] [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@37816ea6
+2025-10-17T17:07:55.116+05:30  INFO 3144 --- [IPLTeamService] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2025-10-17T17:07:55.187+05:30  WARN 3144 --- [IPLTeamService] [main] org.hibernate.orm.deprecation            : HHH90000025: MySQL8Dialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2025-10-17T17:07:55.189+05:30  WARN 3144 --- [IPLTeamService] [main] org.hibernate.orm.deprecation            : HHH90000026: MySQL8Dialect has been deprecated; use org.hibernate.dialect.MySQLDialect instead
+2025-10-17T17:07:55.265+05:30  INFO 3144 --- [IPLTeamService] [main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 8.0
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2025-10-17T17:07:56.967+05:30  INFO 3144 --- [IPLTeamService] [main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-10-17T17:07:57.059+05:30  INFO 3144 --- [IPLTeamService] [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-10-17T17:07:57.463+05:30  WARN 3144 --- [IPLTeamService] [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-10-17T17:07:59.290+05:30  INFO 3144 --- [IPLTeamService] [main] DiscoveryClientOptionalArgsConfiguration : Eureka HTTP Client uses RestTemplate.
+2025-10-17T17:07:59.335+05:30  WARN 3144 --- [IPLTeamService] [main] iguration$LoadBalancerCaffeineWarnLogger : Spring Cloud LoadBalancer is currently working with the default cache. While this cache implementation is useful for development and tests, it's recommended to use Caffeine cache in production.You can switch to using Caffeine cache, by adding it and org.springframework.cache.caffeine.CaffeineCacheManager to the classpath.
+2025-10-17T17:07:59.343+05:30  INFO 3144 --- [IPLTeamService] [main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 17 endpoints beneath base path '/actuator'
+2025-10-17T17:07:59.466+05:30  INFO 3144 --- [IPLTeamService] [main] o.s.c.n.eureka.InstanceInfoFactory       : Setting initial instance status as: STARTING
+2025-10-17T17:07:59.493+05:30  INFO 3144 --- [IPLTeamService] [main] com.netflix.discovery.DiscoveryClient    : Initializing Eureka in region us-east-1
+2025-10-17T17:07:59.498+05:30  INFO 3144 --- [IPLTeamService] [main] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2025-10-17T17:07:59.509+05:30  INFO 3144 --- [IPLTeamService] [main] com.netflix.discovery.DiscoveryClient    : Disable delta property : false
+2025-10-17T17:07:59.509+05:30  INFO 3144 --- [IPLTeamService] [main] com.netflix.discovery.DiscoveryClient    : Single vip registry refresh property : null
+2025-10-17T17:07:59.510+05:30  INFO 3144 --- [IPLTeamService] [main] com.netflix.discovery.DiscoveryClient    : Force full registry fetch : false
+2025-10-17T17:07:59.510+05:30  INFO 3144 --- [IPLTeamService] [main] com.netflix.discovery.DiscoveryClient    : Application is null : false
+2025-10-17T17:07:59.510+05:30  INFO 3144 --- [IPLTeamService] [main] com.netflix.discovery.DiscoveryClient    : Registered Applications size is zero : true
+2025-10-17T17:07:59.510+05:30  INFO 3144 --- [IPLTeamService] [main] com.netflix.discovery.DiscoveryClient    : Application version is -1: true
+2025-10-17T17:07:59.510+05:30  INFO 3144 --- [IPLTeamService] [main] com.netflix.discovery.DiscoveryClient    : Getting all instance registry info from the eureka server
+2025-10-17T17:07:59.899+05:30  INFO 3144 --- [IPLTeamService] [main] com.netflix.discovery.DiscoveryClient    : The response status is 200
+2025-10-17T17:07:59.901+05:30  INFO 3144 --- [IPLTeamService] [main] com.netflix.discovery.DiscoveryClient    : Starting heartbeat executor: renew interval is: 30
+2025-10-17T17:07:59.905+05:30  INFO 3144 --- [IPLTeamService] [main] c.n.discovery.InstanceInfoReplicator     : InstanceInfoReplicator onDemand update allowed rate per min is 4
+2025-10-17T17:07:59.907+05:30  INFO 3144 --- [IPLTeamService] [main] com.netflix.discovery.DiscoveryClient    : Discovery Client initialized at timestamp 1760701079907 with initial instances count: 0
+2025-10-17T17:07:59.913+05:30  INFO 3144 --- [IPLTeamService] [main] o.s.c.n.e.s.EurekaServiceRegistry        : Registering application IPLTEAMSERVICE with eureka with status UP
+2025-10-17T17:07:59.914+05:30  INFO 3144 --- [IPLTeamService] [main] com.netflix.discovery.DiscoveryClient    : Saw local status change event StatusChangeEvent [timestamp=1760701079914, current=UP, previous=STARTING]
+2025-10-17T17:07:59.917+05:30  INFO 3144 --- [IPLTeamService] [DiscoveryClient-InstanceInfoReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_IPLTEAMSERVICE/IPLTeamService:3e2f399cc5115615ed2256c572aababd: registering service...
+2025-10-17T17:07:59.962+05:30  INFO 3144 --- [IPLTeamService] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8081 (http) with context path '/'
+2025-10-17T17:07:59.964+05:30  INFO 3144 --- [IPLTeamService] [main] .s.c.n.e.s.EurekaAutoServiceRegistration : Updating port to 8081
+2025-10-17T17:08:00.125+05:30  INFO 3144 --- [IPLTeamService] [DiscoveryClient-InstanceInfoReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_IPLTEAMSERVICE/IPLTeamService:3e2f399cc5115615ed2256c572aababd - registration status: 204
+2025-10-17T17:08:00.497+05:30  INFO 3144 --- [IPLTeamService] [main] c.s.MinProject1IplTeamServiceApplication : Started MinProject1IplTeamServiceApplication in 10.066 seconds (process running for 10.921)
+2025-10-17T17:08:00.513+05:30  INFO 3144 --- [IPLTeamService] [main] c.s.MinProject1IplTeamServiceApplication : end of main()
+2025-10-17T17:08:00.958+05:30  INFO 3144 --- [IPLTeamService] [RMI TCP Connection(3)-127.0.0.1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-10-17T17:08:00.959+05:30  INFO 3144 --- [IPLTeamService] [RMI TCP Connection(3)-127.0.0.1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2025-10-17T17:08:00.961+05:30  INFO 3144 --- [IPLTeamService] [RMI TCP Connection(3)-127.0.0.1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
+2025-10-17T17:08:01.309+05:30  INFO 3144 --- [IPLTeamService] [registrationTask1] .c.b.a.c.r.DefaultApplicationRegistrator : Application registered itself as 0b6377b94b87
+2025-10-17T17:08:29.914+05:30  INFO 3144 --- [IPLTeamService] [DiscoveryClient-CacheRefreshExecutor-%d] com.netflix.discovery.DiscoveryClient    : Disable delta property : false
+2025-10-17T17:08:29.914+05:30  INFO 3144 --- [IPLTeamService] [DiscoveryClient-CacheRefreshExecutor-%d] com.netflix.discovery.DiscoveryClient    : Single vip registry refresh property : null
+2025-10-17T17:08:29.914+05:30  INFO 3144 --- [IPLTeamService] [DiscoveryClient-CacheRefreshExecutor-%d] com.netflix.discovery.DiscoveryClient    : Force full registry fetch : false
+2025-10-17T17:08:29.914+05:30  INFO 3144 --- [IPLTeamService] [DiscoveryClient-CacheRefreshExecutor-%d] com.netflix.discovery.DiscoveryClient    : Application is null : false
+2025-10-17T17:08:29.914+05:30  INFO 3144 --- [IPLTeamService] [DiscoveryClient-CacheRefreshExecutor-%d] com.netflix.discovery.DiscoveryClient    : Registered Applications size is zero : true
+2025-10-17T17:08:29.914+05:30  INFO 3144 --- [IPLTeamService] [DiscoveryClient-CacheRefreshExecutor-%d] com.netflix.discovery.DiscoveryClient    : Application version is -1: false
+2025-10-17T17:08:29.915+05:30  INFO 3144 --- [IPLTeamService] [DiscoveryClient-CacheRefreshExecutor-%d] com.netflix.discovery.DiscoveryClient    : Getting all instance registry info from the eureka server
+2025-10-17T17:08:29.922+05:30  INFO 3144 --- [IPLTeamService] [DiscoveryClient-CacheRefreshExecutor-%d] com.netflix.discovery.DiscoveryClient    : The response status is 200
+2025-10-17T17:08:59.937+05:30  INFO 3144 --- [IPLTeamService] [DiscoveryClient-CacheRefreshExecutor-%d] com.netflix.discovery.DiscoveryClient    : Disable delta property : false
+2025-10-17T17:08:59.938+05:30  INFO 3144 --- [IPLTeamService] [DiscoveryClient-CacheRefreshExecutor-%d] com.netflix.discovery.DiscoveryClient    : Single vip registry refresh property : null
+2025-10-17T17:08:59.940+05:30  INFO 3144 --- [IPLTeamService] [DiscoveryClient-CacheRefreshExecutor-%d] com.netflix.discovery.DiscoveryClient    : Force full registry fetch : false
+2025-10-17T17:08:59.940+05:30  INFO 3144 --- [IPLTeamService] [DiscoveryClient-CacheRefreshExecutor-%d] com.netflix.discovery.DiscoveryClient    : Application is null : false
+2025-10-17T17:08:59.940+05:30  INFO 3144 --- [IPLTeamService] [DiscoveryClient-CacheRefreshExecutor-%d] com.netflix.discovery.DiscoveryClient    : Registered Applications size is zero : true
+2025-10-17T17:08:59.941+05:30  INFO 3144 --- [IPLTeamService] [DiscoveryClient-CacheRefreshExecutor-%d] com.netflix.discovery.DiscoveryClient    : Application version is -1: false
+2025-10-17T17:08:59.941+05:30  INFO 3144 --- [IPLTeamService] [DiscoveryClient-CacheRefreshExecutor-%d] com.netflix.discovery.DiscoveryClient    : Getting all instance registry info from the eureka server
+2025-10-17T17:08:59.960+05:30  INFO 3144 --- [IPLTeamService] [DiscoveryClient-CacheRefreshExecutor-%d] com.netflix.discovery.DiscoveryClient    : The response status is 200
+2025-10-17T17:09:01.761+05:30  INFO 3144 --- [IPLTeamService] [http-nio-8081-exec-1] com.sg.controller.TeamController         : TeamController.findTeamById()
+2025-10-17T17:09:08.250+05:30  INFO 3144 --- [IPLTeamService] [http-nio-8081-exec-2] com.sg.controller.TeamController         : TeamController.findTeamById()
+2025-10-17T17:09:16.249+05:30  INFO 3144 --- [IPLTeamService] [RMI TCP Connection(6)-127.0.0.1] inMXBeanRegistrar$SpringApplicationAdmin : Application shutdown requested.
+2025-10-17T17:09:16.250+05:30  INFO 3144 --- [IPLTeamService] [RMI TCP Connection(6)-127.0.0.1] o.s.c.n.e.s.EurekaServiceRegistry        : Unregistering application IPLTEAMSERVICE with eureka with status DOWN
+2025-10-17T17:09:16.250+05:30  INFO 3144 --- [IPLTeamService] [RMI TCP Connection(6)-127.0.0.1] com.netflix.discovery.DiscoveryClient    : Saw local status change event StatusChangeEvent [timestamp=1760701156250, current=DOWN, previous=UP]
+2025-10-17T17:09:16.251+05:30  INFO 3144 --- [IPLTeamService] [DiscoveryClient-InstanceInfoReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_IPLTEAMSERVICE/IPLTeamService:3e2f399cc5115615ed2256c572aababd: registering service...
+2025-10-17T17:09:16.254+05:30  INFO 3144 --- [IPLTeamService] [RMI TCP Connection(6)-127.0.0.1] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
+2025-10-17T17:09:16.260+05:30  INFO 3144 --- [IPLTeamService] [DiscoveryClient-InstanceInfoReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_IPLTEAMSERVICE/IPLTeamService:3e2f399cc5115615ed2256c572aababd - registration status: 204
+2025-10-17T17:09:16.324+05:30  INFO 3144 --- [IPLTeamService] [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete
+2025-10-17T17:09:16.334+05:30  INFO 3144 --- [IPLTeamService] [RMI TCP Connection(6)-127.0.0.1] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-10-17T17:09:16.336+05:30  INFO 3144 --- [IPLTeamService] [RMI TCP Connection(6)-127.0.0.1] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2025-10-17T17:09:16.346+05:30  INFO 3144 --- [IPLTeamService] [RMI TCP Connection(6)-127.0.0.1] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2025-10-17T17:09:16.349+05:30  INFO 3144 --- [IPLTeamService] [RMI TCP Connection(6)-127.0.0.1] com.netflix.discovery.DiscoveryClient    : Shutting down DiscoveryClient ...
+2025-10-17T17:09:19.362+05:30  INFO 3144 --- [IPLTeamService] [RMI TCP Connection(6)-127.0.0.1] com.netflix.discovery.DiscoveryClient    : Unregistering ...
+2025-10-17T17:09:19.372+05:30  INFO 3144 --- [IPLTeamService] [RMI TCP Connection(6)-127.0.0.1] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_IPLTEAMSERVICE/IPLTeamService:3e2f399cc5115615ed2256c572aababd - deregister  status: 200
+2025-10-17T17:09:19.373+05:30  INFO 3144 --- [IPLTeamService] [RMI TCP Connection(6)-127.0.0.1] com.netflix.discovery.DiscoveryClient    : Completed shut down of DiscoveryClient
+2025-10-17T17:12:30.925+05:30  INFO 11588 --- [IPLTeamService] [main] c.s.MinProject1IplTeamServiceApplication : Starting MinProject1IplTeamServiceApplication using Java 17.0.6 with PID 11588 (C:\Microservices Workspace\MinProject-1-IPLTeamService\target\classes started by Y7335720 in C:\Microservices Workspace\MinProject-1-IPLTeamService)
+2025-10-17T17:12:30.928+05:30  INFO 11588 --- [IPLTeamService] [main] c.s.MinProject1IplTeamServiceApplication : No active profile set, falling back to 1 default profile: "default"
+2025-10-17T17:12:30.972+05:30  INFO 11588 --- [IPLTeamService] [main] o.s.c.c.c.ConfigServerConfigDataLoader   : Fetching config from server at : http://localhost:8888
+2025-10-17T17:12:30.972+05:30  INFO 11588 --- [IPLTeamService] [main] o.s.c.c.c.ConfigServerConfigDataLoader   : Located environment: name=IPLTeamService, profiles=[default], label=null, version=f11cc85f9250f058e48397802ed16b3f04698179, state=
+2025-10-17T17:12:31.926+05:30  INFO 11588 --- [IPLTeamService] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-10-17T17:12:32.082+05:30  INFO 11588 --- [IPLTeamService] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 146 ms. Found 1 JPA repository interface.
+2025-10-17T17:12:32.242+05:30  INFO 11588 --- [IPLTeamService] [main] o.s.cloud.context.scope.GenericScope     : BeanFactory id=1d560ee3-ce5c-3410-bdc5-a0f4ef8f7fa7
+2025-10-17T17:12:32.639+05:30  INFO 11588 --- [IPLTeamService] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8081 (http)
+2025-10-17T17:12:32.658+05:30  INFO 11588 --- [IPLTeamService] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-10-17T17:12:32.659+05:30  INFO 11588 --- [IPLTeamService] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.46]
+2025-10-17T17:12:32.749+05:30  INFO 11588 --- [IPLTeamService] [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-10-17T17:12:32.750+05:30  INFO 11588 --- [IPLTeamService] [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1772 ms
+2025-10-17T17:12:33.137+05:30  INFO 11588 --- [IPLTeamService] [main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-10-17T17:12:33.205+05:30  INFO 11588 --- [IPLTeamService] [main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.6.29.Final
+2025-10-17T17:12:33.247+05:30  INFO 11588 --- [IPLTeamService] [main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2025-10-17T17:12:33.613+05:30  INFO 11588 --- [IPLTeamService] [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-10-17T17:12:33.655+05:30  INFO 11588 --- [IPLTeamService] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2025-10-17T17:12:33.974+05:30  INFO 11588 --- [IPLTeamService] [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@52a2e2fb
+2025-10-17T17:12:33.977+05:30  INFO 11588 --- [IPLTeamService] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2025-10-17T17:12:34.033+05:30  WARN 11588 --- [IPLTeamService] [main] org.hibernate.orm.deprecation            : HHH90000025: MySQL8Dialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2025-10-17T17:12:34.034+05:30  WARN 11588 --- [IPLTeamService] [main] org.hibernate.orm.deprecation            : HHH90000026: MySQL8Dialect has been deprecated; use org.hibernate.dialect.MySQLDialect instead
+2025-10-17T17:12:34.053+05:30  INFO 11588 --- [IPLTeamService] [main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 8.0
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2025-10-17T17:12:34.915+05:30  INFO 11588 --- [IPLTeamService] [main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-10-17T17:12:34.975+05:30  INFO 11588 --- [IPLTeamService] [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-10-17T17:12:35.277+05:30  WARN 11588 --- [IPLTeamService] [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-10-17T17:12:36.491+05:30  INFO 11588 --- [IPLTeamService] [main] DiscoveryClientOptionalArgsConfiguration : Eureka HTTP Client uses RestTemplate.
+2025-10-17T17:12:36.525+05:30  WARN 11588 --- [IPLTeamService] [main] iguration$LoadBalancerCaffeineWarnLogger : Spring Cloud LoadBalancer is currently working with the default cache. While this cache implementation is useful for development and tests, it's recommended to use Caffeine cache in production.You can switch to using Caffeine cache, by adding it and org.springframework.cache.caffeine.CaffeineCacheManager to the classpath.
+2025-10-17T17:12:36.531+05:30  INFO 11588 --- [IPLTeamService] [main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 17 endpoints beneath base path '/actuator'
+2025-10-17T17:12:36.640+05:30  INFO 11588 --- [IPLTeamService] [main] o.s.c.n.eureka.InstanceInfoFactory       : Setting initial instance status as: STARTING
+2025-10-17T17:12:36.663+05:30  INFO 11588 --- [IPLTeamService] [main] com.netflix.discovery.DiscoveryClient    : Initializing Eureka in region us-east-1
+2025-10-17T17:12:36.667+05:30  INFO 11588 --- [IPLTeamService] [main] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2025-10-17T17:12:36.681+05:30  INFO 11588 --- [IPLTeamService] [main] com.netflix.discovery.DiscoveryClient    : Disable delta property : false
+2025-10-17T17:12:36.682+05:30  INFO 11588 --- [IPLTeamService] [main] com.netflix.discovery.DiscoveryClient    : Single vip registry refresh property : null
+2025-10-17T17:12:36.682+05:30  INFO 11588 --- [IPLTeamService] [main] com.netflix.discovery.DiscoveryClient    : Force full registry fetch : false
+2025-10-17T17:12:36.682+05:30  INFO 11588 --- [IPLTeamService] [main] com.netflix.discovery.DiscoveryClient    : Application is null : false
+2025-10-17T17:12:36.682+05:30  INFO 11588 --- [IPLTeamService] [main] com.netflix.discovery.DiscoveryClient    : Registered Applications size is zero : true
+2025-10-17T17:12:36.682+05:30  INFO 11588 --- [IPLTeamService] [main] com.netflix.discovery.DiscoveryClient    : Application version is -1: true
+2025-10-17T17:12:36.682+05:30  INFO 11588 --- [IPLTeamService] [main] com.netflix.discovery.DiscoveryClient    : Getting all instance registry info from the eureka server
+2025-10-17T17:12:36.847+05:30  INFO 11588 --- [IPLTeamService] [main] com.netflix.discovery.DiscoveryClient    : The response status is 200
+2025-10-17T17:12:36.849+05:30  INFO 11588 --- [IPLTeamService] [main] com.netflix.discovery.DiscoveryClient    : Starting heartbeat executor: renew interval is: 30
+2025-10-17T17:12:36.853+05:30  INFO 11588 --- [IPLTeamService] [main] c.n.discovery.InstanceInfoReplicator     : InstanceInfoReplicator onDemand update allowed rate per min is 4
+2025-10-17T17:12:36.856+05:30  INFO 11588 --- [IPLTeamService] [main] com.netflix.discovery.DiscoveryClient    : Discovery Client initialized at timestamp 1760701356856 with initial instances count: 1
+2025-10-17T17:12:36.862+05:30  INFO 11588 --- [IPLTeamService] [main] o.s.c.n.e.s.EurekaServiceRegistry        : Registering application IPLTEAMSERVICE with eureka with status UP
+2025-10-17T17:12:36.863+05:30  INFO 11588 --- [IPLTeamService] [main] com.netflix.discovery.DiscoveryClient    : Saw local status change event StatusChangeEvent [timestamp=1760701356863, current=UP, previous=STARTING]
+2025-10-17T17:12:36.865+05:30  INFO 11588 --- [IPLTeamService] [DiscoveryClient-InstanceInfoReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_IPLTEAMSERVICE/IPLTeamService:38e93aed3d765ab2deabc7ba766e1c4b: registering service...
+2025-10-17T17:12:36.901+05:30  INFO 11588 --- [IPLTeamService] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8081 (http) with context path '/'
+2025-10-17T17:12:36.903+05:30  INFO 11588 --- [IPLTeamService] [main] .s.c.n.e.s.EurekaAutoServiceRegistration : Updating port to 8081
+2025-10-17T17:12:36.923+05:30  INFO 11588 --- [IPLTeamService] [DiscoveryClient-InstanceInfoReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_IPLTEAMSERVICE/IPLTeamService:38e93aed3d765ab2deabc7ba766e1c4b - registration status: 204
+2025-10-17T17:12:37.213+05:30  INFO 11588 --- [IPLTeamService] [main] c.s.MinProject1IplTeamServiceApplication : Started MinProject1IplTeamServiceApplication in 8.231 seconds (process running for 9.539)
+2025-10-17T17:12:37.226+05:30  INFO 11588 --- [IPLTeamService] [main] c.s.MinProject1IplTeamServiceApplication : end of main()
+2025-10-17T17:12:37.256+05:30  INFO 11588 --- [IPLTeamService] [registrationTask1] .c.b.a.c.r.DefaultApplicationRegistrator : Application registered itself as 0b6377b94b87
+2025-10-17T17:12:39.352+05:30  INFO 11588 --- [IPLTeamService] [RMI TCP Connection(3)-127.0.0.1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-10-17T17:12:39.353+05:30  INFO 11588 --- [IPLTeamService] [RMI TCP Connection(3)-127.0.0.1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2025-10-17T17:12:39.355+05:30  INFO 11588 --- [IPLTeamService] [RMI TCP Connection(3)-127.0.0.1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 2 ms
+2025-10-17T17:14:32.082+05:30  INFO 11588 --- [IPLTeamService] [http-nio-8081-exec-1] com.sg.controller.TeamController         : TeamController.findTeamById()
+2025-10-17T17:15:02.540+05:30  INFO 11588 --- [IPLTeamService] [RMI TCP Connection(7)-127.0.0.1] inMXBeanRegistrar$SpringApplicationAdmin : Application shutdown requested.
+2025-10-17T17:15:02.541+05:30  INFO 11588 --- [IPLTeamService] [RMI TCP Connection(7)-127.0.0.1] o.s.c.n.e.s.EurekaServiceRegistry        : Unregistering application IPLTEAMSERVICE with eureka with status DOWN
+2025-10-17T17:15:02.542+05:30  INFO 11588 --- [IPLTeamService] [RMI TCP Connection(7)-127.0.0.1] com.netflix.discovery.DiscoveryClient    : Saw local status change event StatusChangeEvent [timestamp=1760701502542, current=DOWN, previous=UP]
+2025-10-17T17:15:02.542+05:30  INFO 11588 --- [IPLTeamService] [DiscoveryClient-InstanceInfoReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_IPLTEAMSERVICE/IPLTeamService:38e93aed3d765ab2deabc7ba766e1c4b: registering service...
+2025-10-17T17:15:02.545+05:30  INFO 11588 --- [IPLTeamService] [RMI TCP Connection(7)-127.0.0.1] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
+2025-10-17T17:15:02.552+05:30  INFO 11588 --- [IPLTeamService] [DiscoveryClient-InstanceInfoReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_IPLTEAMSERVICE/IPLTeamService:38e93aed3d765ab2deabc7ba766e1c4b - registration status: 204
+2025-10-17T17:15:02.619+05:30  INFO 11588 --- [IPLTeamService] [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete
+2025-10-17T17:15:02.629+05:30  INFO 11588 --- [IPLTeamService] [RMI TCP Connection(7)-127.0.0.1] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-10-17T17:15:02.633+05:30  INFO 11588 --- [IPLTeamService] [RMI TCP Connection(7)-127.0.0.1] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2025-10-17T17:15:02.647+05:30  INFO 11588 --- [IPLTeamService] [RMI TCP Connection(7)-127.0.0.1] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2025-10-17T17:15:02.648+05:30  INFO 11588 --- [IPLTeamService] [RMI TCP Connection(7)-127.0.0.1] com.netflix.discovery.DiscoveryClient    : Shutting down DiscoveryClient ...
+2025-10-17T17:15:05.664+05:30  INFO 11588 --- [IPLTeamService] [RMI TCP Connection(7)-127.0.0.1] com.netflix.discovery.DiscoveryClient    : Unregistering ...
+2025-10-17T17:15:05.677+05:30  INFO 11588 --- [IPLTeamService] [RMI TCP Connection(7)-127.0.0.1] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_IPLTEAMSERVICE/IPLTeamService:38e93aed3d765ab2deabc7ba766e1c4b - deregister  status: 200
+2025-10-17T17:15:05.677+05:30  INFO 11588 --- [IPLTeamService] [RMI TCP Connection(7)-127.0.0.1] com.netflix.discovery.DiscoveryClient    : Completed shut down of DiscoveryClient
+2025-10-17T17:21:19.524+05:30  INFO 9484 --- [IPLTeamService] [main] c.s.MinProject1IplTeamServiceApplication : Starting MinProject1IplTeamServiceApplication using Java 17.0.6 with PID 9484 (C:\Microservices Workspace\MinProject-1-IPLTeamService\target\classes started by Y7335720 in C:\Microservices Workspace\MinProject-1-IPLTeamService)
+2025-10-17T17:21:19.525+05:30  INFO 9484 --- [IPLTeamService] [main] c.s.MinProject1IplTeamServiceApplication : No active profile set, falling back to 1 default profile: "default"
+2025-10-17T17:21:19.564+05:30  INFO 9484 --- [IPLTeamService] [main] o.s.c.c.c.ConfigServerConfigDataLoader   : Fetching config from server at : http://localhost:8888
+2025-10-17T17:21:19.565+05:30  INFO 9484 --- [IPLTeamService] [main] o.s.c.c.c.ConfigServerConfigDataLoader   : Located environment: name=IPLTeamService, profiles=[default], label=null, version=f11cc85f9250f058e48397802ed16b3f04698179, state=
+2025-10-17T17:21:20.754+05:30  INFO 9484 --- [IPLTeamService] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-10-17T17:21:20.954+05:30  INFO 9484 --- [IPLTeamService] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 189 ms. Found 1 JPA repository interface.
+2025-10-17T17:21:21.211+05:30  INFO 9484 --- [IPLTeamService] [main] o.s.cloud.context.scope.GenericScope     : BeanFactory id=1d560ee3-ce5c-3410-bdc5-a0f4ef8f7fa7
+2025-10-17T17:21:21.807+05:30  INFO 9484 --- [IPLTeamService] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8081 (http)
+2025-10-17T17:21:21.825+05:30  INFO 9484 --- [IPLTeamService] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-10-17T17:21:21.826+05:30  INFO 9484 --- [IPLTeamService] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.46]
+2025-10-17T17:21:21.929+05:30  INFO 9484 --- [IPLTeamService] [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-10-17T17:21:21.929+05:30  INFO 9484 --- [IPLTeamService] [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 2361 ms
+2025-10-17T17:21:22.381+05:30  INFO 9484 --- [IPLTeamService] [main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-10-17T17:21:22.445+05:30  INFO 9484 --- [IPLTeamService] [main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.6.29.Final
+2025-10-17T17:21:22.487+05:30  INFO 9484 --- [IPLTeamService] [main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2025-10-17T17:21:22.789+05:30  INFO 9484 --- [IPLTeamService] [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-10-17T17:21:22.832+05:30  INFO 9484 --- [IPLTeamService] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2025-10-17T17:21:23.237+05:30  INFO 9484 --- [IPLTeamService] [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@2dec57c5
+2025-10-17T17:21:23.240+05:30  INFO 9484 --- [IPLTeamService] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2025-10-17T17:21:23.311+05:30  WARN 9484 --- [IPLTeamService] [main] org.hibernate.orm.deprecation            : HHH90000025: MySQL8Dialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2025-10-17T17:21:23.312+05:30  WARN 9484 --- [IPLTeamService] [main] org.hibernate.orm.deprecation            : HHH90000026: MySQL8Dialect has been deprecated; use org.hibernate.dialect.MySQLDialect instead
+2025-10-17T17:21:23.337+05:30  INFO 9484 --- [IPLTeamService] [main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 8.0
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2025-10-17T17:21:24.355+05:30  INFO 9484 --- [IPLTeamService] [main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-10-17T17:21:24.438+05:30  INFO 9484 --- [IPLTeamService] [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-10-17T17:21:25.008+05:30  WARN 9484 --- [IPLTeamService] [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-10-17T17:21:26.577+05:30  INFO 9484 --- [IPLTeamService] [main] DiscoveryClientOptionalArgsConfiguration : Eureka HTTP Client uses RestTemplate.
+2025-10-17T17:21:26.638+05:30  WARN 9484 --- [IPLTeamService] [main] iguration$LoadBalancerCaffeineWarnLogger : Spring Cloud LoadBalancer is currently working with the default cache. While this cache implementation is useful for development and tests, it's recommended to use Caffeine cache in production.You can switch to using Caffeine cache, by adding it and org.springframework.cache.caffeine.CaffeineCacheManager to the classpath.
+2025-10-17T17:21:26.645+05:30  INFO 9484 --- [IPLTeamService] [main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 17 endpoints beneath base path '/actuator'
+2025-10-17T17:21:26.765+05:30  INFO 9484 --- [IPLTeamService] [main] o.s.c.n.eureka.InstanceInfoFactory       : Setting initial instance status as: STARTING
+2025-10-17T17:21:26.798+05:30  INFO 9484 --- [IPLTeamService] [main] com.netflix.discovery.DiscoveryClient    : Initializing Eureka in region us-east-1
+2025-10-17T17:21:26.802+05:30  INFO 9484 --- [IPLTeamService] [main] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2025-10-17T17:21:26.816+05:30  INFO 9484 --- [IPLTeamService] [main] com.netflix.discovery.DiscoveryClient    : Disable delta property : false
+2025-10-17T17:21:26.816+05:30  INFO 9484 --- [IPLTeamService] [main] com.netflix.discovery.DiscoveryClient    : Single vip registry refresh property : null
+2025-10-17T17:21:26.816+05:30  INFO 9484 --- [IPLTeamService] [main] com.netflix.discovery.DiscoveryClient    : Force full registry fetch : false
+2025-10-17T17:21:26.816+05:30  INFO 9484 --- [IPLTeamService] [main] com.netflix.discovery.DiscoveryClient    : Application is null : false
+2025-10-17T17:21:26.816+05:30  INFO 9484 --- [IPLTeamService] [main] com.netflix.discovery.DiscoveryClient    : Registered Applications size is zero : true
+2025-10-17T17:21:26.816+05:30  INFO 9484 --- [IPLTeamService] [main] com.netflix.discovery.DiscoveryClient    : Application version is -1: true
+2025-10-17T17:21:26.816+05:30  INFO 9484 --- [IPLTeamService] [main] com.netflix.discovery.DiscoveryClient    : Getting all instance registry info from the eureka server
+2025-10-17T17:21:27.170+05:30  INFO 9484 --- [IPLTeamService] [main] com.netflix.discovery.DiscoveryClient    : The response status is 200
+2025-10-17T17:21:27.172+05:30  INFO 9484 --- [IPLTeamService] [main] com.netflix.discovery.DiscoveryClient    : Starting heartbeat executor: renew interval is: 30
+2025-10-17T17:21:27.174+05:30  INFO 9484 --- [IPLTeamService] [main] c.n.discovery.InstanceInfoReplicator     : InstanceInfoReplicator onDemand update allowed rate per min is 4
+2025-10-17T17:21:27.177+05:30  INFO 9484 --- [IPLTeamService] [main] com.netflix.discovery.DiscoveryClient    : Discovery Client initialized at timestamp 1760701887176 with initial instances count: 0
+2025-10-17T17:21:27.182+05:30  INFO 9484 --- [IPLTeamService] [main] o.s.c.n.e.s.EurekaServiceRegistry        : Registering application IPLTEAMSERVICE with eureka with status UP
+2025-10-17T17:21:27.183+05:30  INFO 9484 --- [IPLTeamService] [main] com.netflix.discovery.DiscoveryClient    : Saw local status change event StatusChangeEvent [timestamp=1760701887183, current=UP, previous=STARTING]
+2025-10-17T17:21:27.188+05:30  INFO 9484 --- [IPLTeamService] [DiscoveryClient-InstanceInfoReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_IPLTEAMSERVICE/IPLTeamService:14d1699ad4a1aef982c985b51939a387: registering service...
+2025-10-17T17:21:27.233+05:30  INFO 9484 --- [IPLTeamService] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8081 (http) with context path '/'
+2025-10-17T17:21:27.234+05:30  INFO 9484 --- [IPLTeamService] [main] .s.c.n.e.s.EurekaAutoServiceRegistration : Updating port to 8081
+2025-10-17T17:21:27.379+05:30  INFO 9484 --- [IPLTeamService] [DiscoveryClient-InstanceInfoReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_IPLTEAMSERVICE/IPLTeamService:14d1699ad4a1aef982c985b51939a387 - registration status: 204
+2025-10-17T17:21:27.773+05:30  INFO 9484 --- [IPLTeamService] [main] c.s.MinProject1IplTeamServiceApplication : Started MinProject1IplTeamServiceApplication in 10.672 seconds (process running for 11.982)
+2025-10-17T17:21:27.788+05:30  INFO 9484 --- [IPLTeamService] [main] c.s.MinProject1IplTeamServiceApplication : end of main()
+2025-10-17T17:21:28.314+05:30  INFO 9484 --- [IPLTeamService] [registrationTask1] .c.b.a.c.r.DefaultApplicationRegistrator : Application registered itself as 0b6377b94b87
+2025-10-17T17:21:28.431+05:30  INFO 9484 --- [IPLTeamService] [RMI TCP Connection(3)-127.0.0.1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-10-17T17:21:28.432+05:30  INFO 9484 --- [IPLTeamService] [RMI TCP Connection(3)-127.0.0.1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2025-10-17T17:21:28.436+05:30  INFO 9484 --- [IPLTeamService] [RMI TCP Connection(3)-127.0.0.1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 3 ms
+2025-10-17T17:21:54.697+05:30  INFO 9484 --- [IPLTeamService] [http-nio-8081-exec-1] com.sg.controller.TeamController         : TeamController.findTeamById()
+2025-10-17T17:21:56.353+05:30  INFO 9484 --- [IPLTeamService] [http-nio-8081-exec-2] com.sg.controller.TeamController         : TeamController.findTeamById()
+2025-10-17T17:21:57.182+05:30  INFO 9484 --- [IPLTeamService] [DiscoveryClient-CacheRefreshExecutor-%d] com.netflix.discovery.DiscoveryClient    : Disable delta property : false
+2025-10-17T17:21:57.183+05:30  INFO 9484 --- [IPLTeamService] [DiscoveryClient-CacheRefreshExecutor-%d] com.netflix.discovery.DiscoveryClient    : Single vip registry refresh property : null
+2025-10-17T17:21:57.183+05:30  INFO 9484 --- [IPLTeamService] [DiscoveryClient-CacheRefreshExecutor-%d] com.netflix.discovery.DiscoveryClient    : Force full registry fetch : false
+2025-10-17T17:21:57.184+05:30  INFO 9484 --- [IPLTeamService] [DiscoveryClient-CacheRefreshExecutor-%d] com.netflix.discovery.DiscoveryClient    : Application is null : false
+2025-10-17T17:21:57.185+05:30  INFO 9484 --- [IPLTeamService] [DiscoveryClient-CacheRefreshExecutor-%d] com.netflix.discovery.DiscoveryClient    : Registered Applications size is zero : true
+2025-10-17T17:21:57.186+05:30  INFO 9484 --- [IPLTeamService] [DiscoveryClient-CacheRefreshExecutor-%d] com.netflix.discovery.DiscoveryClient    : Application version is -1: false
+2025-10-17T17:21:57.186+05:30  INFO 9484 --- [IPLTeamService] [DiscoveryClient-CacheRefreshExecutor-%d] com.netflix.discovery.DiscoveryClient    : Getting all instance registry info from the eureka server
+2025-10-17T17:21:57.211+05:30  INFO 9484 --- [IPLTeamService] [DiscoveryClient-CacheRefreshExecutor-%d] com.netflix.discovery.DiscoveryClient    : The response status is 200
+2025-10-17T17:22:03.548+05:30  INFO 9484 --- [IPLTeamService] [RMI TCP Connection(5)-127.0.0.1] inMXBeanRegistrar$SpringApplicationAdmin : Application shutdown requested.
+2025-10-17T17:22:03.550+05:30  INFO 9484 --- [IPLTeamService] [RMI TCP Connection(5)-127.0.0.1] o.s.c.n.e.s.EurekaServiceRegistry        : Unregistering application IPLTEAMSERVICE with eureka with status DOWN
+2025-10-17T17:22:03.550+05:30  INFO 9484 --- [IPLTeamService] [RMI TCP Connection(5)-127.0.0.1] com.netflix.discovery.DiscoveryClient    : Saw local status change event StatusChangeEvent [timestamp=1760701923550, current=DOWN, previous=UP]
+2025-10-17T17:22:03.551+05:30  INFO 9484 --- [IPLTeamService] [DiscoveryClient-InstanceInfoReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_IPLTEAMSERVICE/IPLTeamService:14d1699ad4a1aef982c985b51939a387: registering service...
+2025-10-17T17:22:03.556+05:30  INFO 9484 --- [IPLTeamService] [RMI TCP Connection(5)-127.0.0.1] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
+2025-10-17T17:22:03.566+05:30  INFO 9484 --- [IPLTeamService] [DiscoveryClient-InstanceInfoReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_IPLTEAMSERVICE/IPLTeamService:14d1699ad4a1aef982c985b51939a387 - registration status: 204
+2025-10-17T17:22:03.689+05:30  INFO 9484 --- [IPLTeamService] [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete
+2025-10-17T17:22:03.701+05:30  INFO 9484 --- [IPLTeamService] [RMI TCP Connection(5)-127.0.0.1] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-10-17T17:22:03.706+05:30  INFO 9484 --- [IPLTeamService] [RMI TCP Connection(5)-127.0.0.1] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2025-10-17T17:22:03.719+05:30  INFO 9484 --- [IPLTeamService] [RMI TCP Connection(5)-127.0.0.1] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2025-10-17T17:22:03.721+05:30  INFO 9484 --- [IPLTeamService] [RMI TCP Connection(5)-127.0.0.1] com.netflix.discovery.DiscoveryClient    : Shutting down DiscoveryClient ...
+2025-10-17T17:22:06.728+05:30  INFO 9484 --- [IPLTeamService] [RMI TCP Connection(5)-127.0.0.1] com.netflix.discovery.DiscoveryClient    : Unregistering ...
+2025-10-17T17:22:06.738+05:30  INFO 9484 --- [IPLTeamService] [RMI TCP Connection(5)-127.0.0.1] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_IPLTEAMSERVICE/IPLTeamService:14d1699ad4a1aef982c985b51939a387 - deregister  status: 200
+2025-10-17T17:22:06.740+05:30  INFO 9484 --- [IPLTeamService] [RMI TCP Connection(5)-127.0.0.1] com.netflix.discovery.DiscoveryClient    : Completed shut down of DiscoveryClient
+2025-10-17T17:27:41.623+05:30  INFO 7196 --- [IPLTeamService] [main] c.s.MinProject1IplTeamServiceApplication : Starting MinProject1IplTeamServiceApplication using Java 17.0.6 with PID 7196 (C:\Microservices Workspace\MinProject-1-IPLTeamService\target\classes started by Y7335720 in C:\Microservices Workspace\MinProject-1-IPLTeamService)
+2025-10-17T17:27:41.626+05:30  INFO 7196 --- [IPLTeamService] [main] c.s.MinProject1IplTeamServiceApplication : No active profile set, falling back to 1 default profile: "default"
+2025-10-17T17:27:41.679+05:30  INFO 7196 --- [IPLTeamService] [main] o.s.c.c.c.ConfigServerConfigDataLoader   : Fetching config from server at : http://localhost:8888
+2025-10-17T17:27:41.679+05:30  INFO 7196 --- [IPLTeamService] [main] o.s.c.c.c.ConfigServerConfigDataLoader   : Located environment: name=IPLTeamService, profiles=[default], label=null, version=f11cc85f9250f058e48397802ed16b3f04698179, state=
+2025-10-17T17:27:42.718+05:30  INFO 7196 --- [IPLTeamService] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-10-17T17:27:42.846+05:30  INFO 7196 --- [IPLTeamService] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 117 ms. Found 1 JPA repository interface.
+2025-10-17T17:27:42.993+05:30  INFO 7196 --- [IPLTeamService] [main] o.s.cloud.context.scope.GenericScope     : BeanFactory id=1d560ee3-ce5c-3410-bdc5-a0f4ef8f7fa7
+2025-10-17T17:27:43.309+05:30  INFO 7196 --- [IPLTeamService] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8081 (http)
+2025-10-17T17:27:43.323+05:30  INFO 7196 --- [IPLTeamService] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-10-17T17:27:43.324+05:30  INFO 7196 --- [IPLTeamService] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.46]
+2025-10-17T17:27:43.397+05:30  INFO 7196 --- [IPLTeamService] [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-10-17T17:27:43.398+05:30  INFO 7196 --- [IPLTeamService] [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1717 ms
+2025-10-17T17:27:43.788+05:30  INFO 7196 --- [IPLTeamService] [main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-10-17T17:27:43.856+05:30  INFO 7196 --- [IPLTeamService] [main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.6.29.Final
+2025-10-17T17:27:43.899+05:30  INFO 7196 --- [IPLTeamService] [main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2025-10-17T17:27:44.266+05:30  INFO 7196 --- [IPLTeamService] [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-10-17T17:27:44.321+05:30  INFO 7196 --- [IPLTeamService] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2025-10-17T17:27:44.807+05:30  INFO 7196 --- [IPLTeamService] [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@31e9d94f
+2025-10-17T17:27:44.811+05:30  INFO 7196 --- [IPLTeamService] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2025-10-17T17:27:44.931+05:30  WARN 7196 --- [IPLTeamService] [main] org.hibernate.orm.deprecation            : HHH90000025: MySQL8Dialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2025-10-17T17:27:44.934+05:30  WARN 7196 --- [IPLTeamService] [main] org.hibernate.orm.deprecation            : HHH90000026: MySQL8Dialect has been deprecated; use org.hibernate.dialect.MySQLDialect instead
+2025-10-17T17:27:44.996+05:30  INFO 7196 --- [IPLTeamService] [main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 8.0
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2025-10-17T17:27:46.650+05:30  INFO 7196 --- [IPLTeamService] [main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-10-17T17:27:46.746+05:30  INFO 7196 --- [IPLTeamService] [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-10-17T17:27:47.159+05:30  WARN 7196 --- [IPLTeamService] [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-10-17T17:27:49.261+05:30  INFO 7196 --- [IPLTeamService] [main] DiscoveryClientOptionalArgsConfiguration : Eureka HTTP Client uses RestTemplate.
+2025-10-17T17:27:49.306+05:30  WARN 7196 --- [IPLTeamService] [main] iguration$LoadBalancerCaffeineWarnLogger : Spring Cloud LoadBalancer is currently working with the default cache. While this cache implementation is useful for development and tests, it's recommended to use Caffeine cache in production.You can switch to using Caffeine cache, by adding it and org.springframework.cache.caffeine.CaffeineCacheManager to the classpath.
+2025-10-17T17:27:49.314+05:30  INFO 7196 --- [IPLTeamService] [main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 17 endpoints beneath base path '/actuator'
+2025-10-17T17:27:49.446+05:30  INFO 7196 --- [IPLTeamService] [main] o.s.c.n.eureka.InstanceInfoFactory       : Setting initial instance status as: STARTING
+2025-10-17T17:27:49.493+05:30  INFO 7196 --- [IPLTeamService] [main] com.netflix.discovery.DiscoveryClient    : Initializing Eureka in region us-east-1
+2025-10-17T17:27:49.498+05:30  INFO 7196 --- [IPLTeamService] [main] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2025-10-17T17:27:49.510+05:30  INFO 7196 --- [IPLTeamService] [main] com.netflix.discovery.DiscoveryClient    : Disable delta property : false
+2025-10-17T17:27:49.510+05:30  INFO 7196 --- [IPLTeamService] [main] com.netflix.discovery.DiscoveryClient    : Single vip registry refresh property : null
+2025-10-17T17:27:49.511+05:30  INFO 7196 --- [IPLTeamService] [main] com.netflix.discovery.DiscoveryClient    : Force full registry fetch : false
+2025-10-17T17:27:49.511+05:30  INFO 7196 --- [IPLTeamService] [main] com.netflix.discovery.DiscoveryClient    : Application is null : false
+2025-10-17T17:27:49.511+05:30  INFO 7196 --- [IPLTeamService] [main] com.netflix.discovery.DiscoveryClient    : Registered Applications size is zero : true
+2025-10-17T17:27:49.511+05:30  INFO 7196 --- [IPLTeamService] [main] com.netflix.discovery.DiscoveryClient    : Application version is -1: true
+2025-10-17T17:27:49.511+05:30  INFO 7196 --- [IPLTeamService] [main] com.netflix.discovery.DiscoveryClient    : Getting all instance registry info from the eureka server
+2025-10-17T17:27:49.737+05:30  INFO 7196 --- [IPLTeamService] [main] com.netflix.discovery.DiscoveryClient    : The response status is 200
+2025-10-17T17:27:49.740+05:30  INFO 7196 --- [IPLTeamService] [main] com.netflix.discovery.DiscoveryClient    : Starting heartbeat executor: renew interval is: 30
+2025-10-17T17:27:49.743+05:30  INFO 7196 --- [IPLTeamService] [main] c.n.discovery.InstanceInfoReplicator     : InstanceInfoReplicator onDemand update allowed rate per min is 4
+2025-10-17T17:27:49.746+05:30  INFO 7196 --- [IPLTeamService] [main] com.netflix.discovery.DiscoveryClient    : Discovery Client initialized at timestamp 1760702269746 with initial instances count: 1
+2025-10-17T17:27:49.751+05:30  INFO 7196 --- [IPLTeamService] [main] o.s.c.n.e.s.EurekaServiceRegistry        : Registering application IPLTEAMSERVICE with eureka with status UP
+2025-10-17T17:27:49.752+05:30  INFO 7196 --- [IPLTeamService] [main] com.netflix.discovery.DiscoveryClient    : Saw local status change event StatusChangeEvent [timestamp=1760702269752, current=UP, previous=STARTING]
+2025-10-17T17:27:49.755+05:30  INFO 7196 --- [IPLTeamService] [DiscoveryClient-InstanceInfoReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_IPLTEAMSERVICE/IPLTeamService:918ebb39034dfa81e9876677ba4547c1: registering service...
+2025-10-17T17:27:49.799+05:30  INFO 7196 --- [IPLTeamService] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8081 (http) with context path '/'
+2025-10-17T17:27:49.801+05:30  INFO 7196 --- [IPLTeamService] [main] .s.c.n.e.s.EurekaAutoServiceRegistration : Updating port to 8081
+2025-10-17T17:27:49.820+05:30  INFO 7196 --- [IPLTeamService] [DiscoveryClient-InstanceInfoReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_IPLTEAMSERVICE/IPLTeamService:918ebb39034dfa81e9876677ba4547c1 - registration status: 204
+2025-10-17T17:27:50.369+05:30  INFO 7196 --- [IPLTeamService] [main] c.s.MinProject1IplTeamServiceApplication : Started MinProject1IplTeamServiceApplication in 10.563 seconds (process running for 11.422)
+2025-10-17T17:27:50.384+05:30  INFO 7196 --- [IPLTeamService] [main] c.s.MinProject1IplTeamServiceApplication : end of main()
+2025-10-17T17:27:50.426+05:30  INFO 7196 --- [IPLTeamService] [registrationTask1] .c.b.a.c.r.DefaultApplicationRegistrator : Application registered itself as 0b6377b94b87
+2025-10-17T17:27:50.719+05:30  INFO 7196 --- [IPLTeamService] [RMI TCP Connection(3)-127.0.0.1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-10-17T17:27:50.719+05:30  INFO 7196 --- [IPLTeamService] [RMI TCP Connection(3)-127.0.0.1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2025-10-17T17:27:50.721+05:30  INFO 7196 --- [IPLTeamService] [RMI TCP Connection(3)-127.0.0.1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
+2025-10-17T17:28:46.451+05:30  INFO 7196 --- [IPLTeamService] [http-nio-8081-exec-1] com.sg.controller.TeamController         : TeamController.findTeamById()
+2025-10-17T17:28:56.464+05:30  INFO 7196 --- [IPLTeamService] [http-nio-8081-exec-2] com.sg.controller.TeamController         : TeamController.findTeamById()
+2025-10-17T17:29:15.115+05:30  INFO 7196 --- [IPLTeamService] [http-nio-8081-exec-3] com.sg.controller.TeamController         : TeamController.findTeamById()
+2025-10-17T17:29:22.404+05:30  INFO 7196 --- [IPLTeamService] [http-nio-8081-exec-4] com.sg.controller.TeamController         : TeamController.findTeamById()
+2025-10-17T17:29:22.420+05:30  INFO 7196 --- [IPLTeamService] [http-nio-8081-exec-5] com.sg.controller.TeamController         : TeamController.findTeamById()
+2025-10-17T17:29:22.437+05:30  INFO 7196 --- [IPLTeamService] [http-nio-8081-exec-6] com.sg.controller.TeamController         : TeamController.findTeamById()
+2025-10-17T17:29:22.455+05:30  INFO 7196 --- [IPLTeamService] [http-nio-8081-exec-7] com.sg.controller.TeamController         : TeamController.findTeamById()
+2025-10-17T17:29:22.472+05:30  INFO 7196 --- [IPLTeamService] [http-nio-8081-exec-8] com.sg.controller.TeamController         : TeamController.findTeamById()
+2025-10-17T17:29:22.492+05:30  INFO 7196 --- [IPLTeamService] [http-nio-8081-exec-9] com.sg.controller.TeamController         : TeamController.findTeamById()
+2025-10-17T17:29:22.518+05:30  INFO 7196 --- [IPLTeamService] [http-nio-8081-exec-10] com.sg.controller.TeamController         : TeamController.findTeamById()
+2025-10-17T17:29:22.533+05:30  INFO 7196 --- [IPLTeamService] [http-nio-8081-exec-1] com.sg.controller.TeamController         : TeamController.findTeamById()
+2025-10-17T17:29:22.545+05:30  INFO 7196 --- [IPLTeamService] [http-nio-8081-exec-2] com.sg.controller.TeamController         : TeamController.findTeamById()
+2025-10-17T17:29:39.963+05:30  INFO 7196 --- [IPLTeamService] [RMI TCP Connection(7)-127.0.0.1] inMXBeanRegistrar$SpringApplicationAdmin : Application shutdown requested.
+2025-10-17T17:29:39.965+05:30  INFO 7196 --- [IPLTeamService] [RMI TCP Connection(7)-127.0.0.1] o.s.c.n.e.s.EurekaServiceRegistry        : Unregistering application IPLTEAMSERVICE with eureka with status DOWN
+2025-10-17T17:29:39.965+05:30  INFO 7196 --- [IPLTeamService] [RMI TCP Connection(7)-127.0.0.1] com.netflix.discovery.DiscoveryClient    : Saw local status change event StatusChangeEvent [timestamp=1760702379965, current=DOWN, previous=UP]
+2025-10-17T17:29:39.966+05:30  INFO 7196 --- [IPLTeamService] [DiscoveryClient-InstanceInfoReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_IPLTEAMSERVICE/IPLTeamService:918ebb39034dfa81e9876677ba4547c1: registering service...
+2025-10-17T17:29:39.972+05:30  INFO 7196 --- [IPLTeamService] [RMI TCP Connection(7)-127.0.0.1] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
+2025-10-17T17:29:39.976+05:30  INFO 7196 --- [IPLTeamService] [DiscoveryClient-InstanceInfoReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_IPLTEAMSERVICE/IPLTeamService:918ebb39034dfa81e9876677ba4547c1 - registration status: 204
+2025-10-17T17:29:40.033+05:30  INFO 7196 --- [IPLTeamService] [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete
+2025-10-17T17:29:40.041+05:30  INFO 7196 --- [IPLTeamService] [RMI TCP Connection(7)-127.0.0.1] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-10-17T17:29:40.044+05:30  INFO 7196 --- [IPLTeamService] [RMI TCP Connection(7)-127.0.0.1] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2025-10-17T17:29:40.053+05:30  INFO 7196 --- [IPLTeamService] [RMI TCP Connection(7)-127.0.0.1] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2025-10-17T17:29:40.054+05:30  INFO 7196 --- [IPLTeamService] [RMI TCP Connection(7)-127.0.0.1] com.netflix.discovery.DiscoveryClient    : Shutting down DiscoveryClient ...
+2025-10-17T17:29:43.064+05:30  INFO 7196 --- [IPLTeamService] [RMI TCP Connection(7)-127.0.0.1] com.netflix.discovery.DiscoveryClient    : Unregistering ...
+2025-10-17T17:29:43.074+05:30  INFO 7196 --- [IPLTeamService] [RMI TCP Connection(7)-127.0.0.1] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_IPLTEAMSERVICE/IPLTeamService:918ebb39034dfa81e9876677ba4547c1 - deregister  status: 200
+2025-10-17T17:29:43.075+05:30  INFO 7196 --- [IPLTeamService] [RMI TCP Connection(7)-127.0.0.1] com.netflix.discovery.DiscoveryClient    : Completed shut down of DiscoveryClient
+2025-10-17T17:46:23.764+05:30  INFO 24196 --- [IPLTeamService] [main] c.s.MinProject1IplTeamServiceApplication : Starting MinProject1IplTeamServiceApplication using Java 17.0.6 with PID 24196 (C:\Microservices Workspace\MinProject-1-IPLTeamService\target\classes started by Y7335720 in C:\Microservices Workspace\MinProject-1-IPLTeamService)
+2025-10-17T17:46:23.766+05:30  INFO 24196 --- [IPLTeamService] [main] c.s.MinProject1IplTeamServiceApplication : No active profile set, falling back to 1 default profile: "default"
+2025-10-17T17:46:23.806+05:30  INFO 24196 --- [IPLTeamService] [main] o.s.c.c.c.ConfigServerConfigDataLoader   : Fetching config from server at : http://localhost:8888
+2025-10-17T17:46:23.806+05:30  INFO 24196 --- [IPLTeamService] [main] o.s.c.c.c.ConfigServerConfigDataLoader   : Located environment: name=IPLTeamService, profiles=[default], label=null, version=f11cc85f9250f058e48397802ed16b3f04698179, state=
+2025-10-17T17:46:24.838+05:30  INFO 24196 --- [IPLTeamService] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-10-17T17:46:25.001+05:30  INFO 24196 --- [IPLTeamService] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 152 ms. Found 1 JPA repository interface.
+2025-10-17T17:46:25.165+05:30  INFO 24196 --- [IPLTeamService] [main] o.s.cloud.context.scope.GenericScope     : BeanFactory id=1d560ee3-ce5c-3410-bdc5-a0f4ef8f7fa7
+2025-10-17T17:46:25.544+05:30  INFO 24196 --- [IPLTeamService] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8081 (http)
+2025-10-17T17:46:25.558+05:30  INFO 24196 --- [IPLTeamService] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-10-17T17:46:25.559+05:30  INFO 24196 --- [IPLTeamService] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.46]
+2025-10-17T17:46:25.652+05:30  INFO 24196 --- [IPLTeamService] [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-10-17T17:46:25.653+05:30  INFO 24196 --- [IPLTeamService] [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1845 ms
+2025-10-17T17:46:26.038+05:30  INFO 24196 --- [IPLTeamService] [main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-10-17T17:46:26.088+05:30  INFO 24196 --- [IPLTeamService] [main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.6.29.Final
+2025-10-17T17:46:26.124+05:30  INFO 24196 --- [IPLTeamService] [main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2025-10-17T17:46:26.412+05:30  INFO 24196 --- [IPLTeamService] [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-10-17T17:46:26.448+05:30  INFO 24196 --- [IPLTeamService] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2025-10-17T17:46:26.746+05:30  INFO 24196 --- [IPLTeamService] [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@31ab75a5
+2025-10-17T17:46:26.748+05:30  INFO 24196 --- [IPLTeamService] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2025-10-17T17:46:26.799+05:30  WARN 24196 --- [IPLTeamService] [main] org.hibernate.orm.deprecation            : HHH90000025: MySQL8Dialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2025-10-17T17:46:26.801+05:30  WARN 24196 --- [IPLTeamService] [main] org.hibernate.orm.deprecation            : HHH90000026: MySQL8Dialect has been deprecated; use org.hibernate.dialect.MySQLDialect instead
+2025-10-17T17:46:26.821+05:30  INFO 24196 --- [IPLTeamService] [main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 8.0
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2025-10-17T17:46:27.705+05:30  INFO 24196 --- [IPLTeamService] [main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-10-17T17:46:27.771+05:30  INFO 24196 --- [IPLTeamService] [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-10-17T17:46:28.080+05:30  WARN 24196 --- [IPLTeamService] [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-10-17T17:46:29.836+05:30  INFO 24196 --- [IPLTeamService] [main] DiscoveryClientOptionalArgsConfiguration : Eureka HTTP Client uses RestTemplate.
+2025-10-17T17:46:29.877+05:30  WARN 24196 --- [IPLTeamService] [main] iguration$LoadBalancerCaffeineWarnLogger : Spring Cloud LoadBalancer is currently working with the default cache. While this cache implementation is useful for development and tests, it's recommended to use Caffeine cache in production.You can switch to using Caffeine cache, by adding it and org.springframework.cache.caffeine.CaffeineCacheManager to the classpath.
+2025-10-17T17:46:29.882+05:30  INFO 24196 --- [IPLTeamService] [main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 17 endpoints beneath base path '/actuator'
+2025-10-17T17:46:29.991+05:30  INFO 24196 --- [IPLTeamService] [main] o.s.c.n.eureka.InstanceInfoFactory       : Setting initial instance status as: STARTING
+2025-10-17T17:46:30.022+05:30  INFO 24196 --- [IPLTeamService] [main] com.netflix.discovery.DiscoveryClient    : Initializing Eureka in region us-east-1
+2025-10-17T17:46:30.026+05:30  INFO 24196 --- [IPLTeamService] [main] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2025-10-17T17:46:30.036+05:30  INFO 24196 --- [IPLTeamService] [main] com.netflix.discovery.DiscoveryClient    : Disable delta property : false
+2025-10-17T17:46:30.037+05:30  INFO 24196 --- [IPLTeamService] [main] com.netflix.discovery.DiscoveryClient    : Single vip registry refresh property : null
+2025-10-17T17:46:30.037+05:30  INFO 24196 --- [IPLTeamService] [main] com.netflix.discovery.DiscoveryClient    : Force full registry fetch : false
+2025-10-17T17:46:30.037+05:30  INFO 24196 --- [IPLTeamService] [main] com.netflix.discovery.DiscoveryClient    : Application is null : false
+2025-10-17T17:46:30.037+05:30  INFO 24196 --- [IPLTeamService] [main] com.netflix.discovery.DiscoveryClient    : Registered Applications size is zero : true
+2025-10-17T17:46:30.038+05:30  INFO 24196 --- [IPLTeamService] [main] com.netflix.discovery.DiscoveryClient    : Application version is -1: true
+2025-10-17T17:46:30.038+05:30  INFO 24196 --- [IPLTeamService] [main] com.netflix.discovery.DiscoveryClient    : Getting all instance registry info from the eureka server
+2025-10-17T17:46:30.325+05:30  INFO 24196 --- [IPLTeamService] [main] com.netflix.discovery.DiscoveryClient    : The response status is 200
+2025-10-17T17:46:30.327+05:30  INFO 24196 --- [IPLTeamService] [main] com.netflix.discovery.DiscoveryClient    : Starting heartbeat executor: renew interval is: 30
+2025-10-17T17:46:30.329+05:30  INFO 24196 --- [IPLTeamService] [main] c.n.discovery.InstanceInfoReplicator     : InstanceInfoReplicator onDemand update allowed rate per min is 4
+2025-10-17T17:46:30.331+05:30  INFO 24196 --- [IPLTeamService] [main] com.netflix.discovery.DiscoveryClient    : Discovery Client initialized at timestamp 1760703390330 with initial instances count: 0
+2025-10-17T17:46:30.335+05:30  INFO 24196 --- [IPLTeamService] [main] o.s.c.n.e.s.EurekaServiceRegistry        : Registering application IPLTEAMSERVICE with eureka with status UP
+2025-10-17T17:46:30.336+05:30  INFO 24196 --- [IPLTeamService] [main] com.netflix.discovery.DiscoveryClient    : Saw local status change event StatusChangeEvent [timestamp=1760703390336, current=UP, previous=STARTING]
+2025-10-17T17:46:30.338+05:30  INFO 24196 --- [IPLTeamService] [DiscoveryClient-InstanceInfoReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_IPLTEAMSERVICE/IPLTeamService:5245c2a65d603469b1cabfeb14102a8b: registering service...
+2025-10-17T17:46:30.372+05:30  INFO 24196 --- [IPLTeamService] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8081 (http) with context path '/'
+2025-10-17T17:46:30.374+05:30  INFO 24196 --- [IPLTeamService] [main] .s.c.n.e.s.EurekaAutoServiceRegistration : Updating port to 8081
+2025-10-17T17:46:30.504+05:30  INFO 24196 --- [IPLTeamService] [DiscoveryClient-InstanceInfoReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_IPLTEAMSERVICE/IPLTeamService:5245c2a65d603469b1cabfeb14102a8b - registration status: 204
+2025-10-17T17:46:30.813+05:30  INFO 24196 --- [IPLTeamService] [main] c.s.MinProject1IplTeamServiceApplication : Started MinProject1IplTeamServiceApplication in 9.307 seconds (process running for 10.27)
+2025-10-17T17:46:30.826+05:30  INFO 24196 --- [IPLTeamService] [main] c.s.MinProject1IplTeamServiceApplication : end of main()
+2025-10-17T17:46:31.040+05:30  INFO 24196 --- [IPLTeamService] [RMI TCP Connection(3)-127.0.0.1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-10-17T17:46:31.041+05:30  INFO 24196 --- [IPLTeamService] [RMI TCP Connection(3)-127.0.0.1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2025-10-17T17:46:31.044+05:30  INFO 24196 --- [IPLTeamService] [RMI TCP Connection(3)-127.0.0.1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 2 ms
+2025-10-17T17:46:31.333+05:30  INFO 24196 --- [IPLTeamService] [registrationTask1] .c.b.a.c.r.DefaultApplicationRegistrator : Application registered itself as 0b6377b94b87
+2025-10-17T17:47:00.329+05:30  INFO 24196 --- [IPLTeamService] [DiscoveryClient-CacheRefreshExecutor-%d] com.netflix.discovery.DiscoveryClient    : Disable delta property : false
+2025-10-17T17:47:00.329+05:30  INFO 24196 --- [IPLTeamService] [DiscoveryClient-CacheRefreshExecutor-%d] com.netflix.discovery.DiscoveryClient    : Single vip registry refresh property : null
+2025-10-17T17:47:00.329+05:30  INFO 24196 --- [IPLTeamService] [DiscoveryClient-CacheRefreshExecutor-%d] com.netflix.discovery.DiscoveryClient    : Force full registry fetch : false
+2025-10-17T17:47:00.331+05:30  INFO 24196 --- [IPLTeamService] [DiscoveryClient-CacheRefreshExecutor-%d] com.netflix.discovery.DiscoveryClient    : Application is null : false
+2025-10-17T17:47:00.331+05:30  INFO 24196 --- [IPLTeamService] [DiscoveryClient-CacheRefreshExecutor-%d] com.netflix.discovery.DiscoveryClient    : Registered Applications size is zero : true
+2025-10-17T17:47:00.331+05:30  INFO 24196 --- [IPLTeamService] [DiscoveryClient-CacheRefreshExecutor-%d] com.netflix.discovery.DiscoveryClient    : Application version is -1: false
+2025-10-17T17:47:00.331+05:30  INFO 24196 --- [IPLTeamService] [DiscoveryClient-CacheRefreshExecutor-%d] com.netflix.discovery.DiscoveryClient    : Getting all instance registry info from the eureka server
+2025-10-17T17:47:00.342+05:30  INFO 24196 --- [IPLTeamService] [DiscoveryClient-CacheRefreshExecutor-%d] com.netflix.discovery.DiscoveryClient    : The response status is 200
+2025-10-17T17:47:33.709+05:30  INFO 24196 --- [IPLTeamService] [http-nio-8081-exec-1] com.sg.controller.TeamController         : TeamController.findTeamById()
+2025-10-17T17:47:42.041+05:30  INFO 24196 --- [IPLTeamService] [RMI TCP Connection(6)-127.0.0.1] inMXBeanRegistrar$SpringApplicationAdmin : Application shutdown requested.
+2025-10-17T17:47:42.042+05:30  INFO 24196 --- [IPLTeamService] [RMI TCP Connection(6)-127.0.0.1] o.s.c.n.e.s.EurekaServiceRegistry        : Unregistering application IPLTEAMSERVICE with eureka with status DOWN
+2025-10-17T17:47:42.042+05:30  INFO 24196 --- [IPLTeamService] [RMI TCP Connection(6)-127.0.0.1] com.netflix.discovery.DiscoveryClient    : Saw local status change event StatusChangeEvent [timestamp=1760703462042, current=DOWN, previous=UP]
+2025-10-17T17:47:42.042+05:30  INFO 24196 --- [IPLTeamService] [DiscoveryClient-InstanceInfoReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_IPLTEAMSERVICE/IPLTeamService:5245c2a65d603469b1cabfeb14102a8b: registering service...
+2025-10-17T17:47:42.045+05:30  INFO 24196 --- [IPLTeamService] [RMI TCP Connection(6)-127.0.0.1] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
+2025-10-17T17:47:42.051+05:30  INFO 24196 --- [IPLTeamService] [DiscoveryClient-InstanceInfoReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_IPLTEAMSERVICE/IPLTeamService:5245c2a65d603469b1cabfeb14102a8b - registration status: 204
+2025-10-17T17:47:42.111+05:30  INFO 24196 --- [IPLTeamService] [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete
+2025-10-17T17:47:42.120+05:30  INFO 24196 --- [IPLTeamService] [RMI TCP Connection(6)-127.0.0.1] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-10-17T17:47:42.124+05:30  INFO 24196 --- [IPLTeamService] [RMI TCP Connection(6)-127.0.0.1] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2025-10-17T17:47:42.137+05:30  INFO 24196 --- [IPLTeamService] [RMI TCP Connection(6)-127.0.0.1] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2025-10-17T17:47:42.138+05:30  INFO 24196 --- [IPLTeamService] [RMI TCP Connection(6)-127.0.0.1] com.netflix.discovery.DiscoveryClient    : Shutting down DiscoveryClient ...
+2025-10-17T17:47:45.147+05:30  INFO 24196 --- [IPLTeamService] [RMI TCP Connection(6)-127.0.0.1] com.netflix.discovery.DiscoveryClient    : Unregistering ...
+2025-10-17T17:47:45.156+05:30  INFO 24196 --- [IPLTeamService] [RMI TCP Connection(6)-127.0.0.1] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_IPLTEAMSERVICE/IPLTeamService:5245c2a65d603469b1cabfeb14102a8b - deregister  status: 200
+2025-10-17T17:47:45.157+05:30  INFO 24196 --- [IPLTeamService] [RMI TCP Connection(6)-127.0.0.1] com.netflix.discovery.DiscoveryClient    : Completed shut down of DiscoveryClient
+2025-10-17T17:49:43.549+05:30  INFO 7600 --- [IPLTeamService] [main] c.s.MinProject1IplTeamServiceApplication : Starting MinProject1IplTeamServiceApplication using Java 17.0.6 with PID 7600 (C:\Microservices Workspace\MinProject-1-IPLTeamService\target\classes started by Y7335720 in C:\Microservices Workspace\MinProject-1-IPLTeamService)
+2025-10-17T17:49:43.551+05:30  INFO 7600 --- [IPLTeamService] [main] c.s.MinProject1IplTeamServiceApplication : No active profile set, falling back to 1 default profile: "default"
+2025-10-17T17:49:43.599+05:30  INFO 7600 --- [IPLTeamService] [main] o.s.c.c.c.ConfigServerConfigDataLoader   : Fetching config from server at : http://localhost:8888
+2025-10-17T17:49:43.600+05:30  INFO 7600 --- [IPLTeamService] [main] o.s.c.c.c.ConfigServerConfigDataLoader   : Located environment: name=IPLTeamService, profiles=[default], label=null, version=f11cc85f9250f058e48397802ed16b3f04698179, state=
+2025-10-17T17:49:44.578+05:30  INFO 7600 --- [IPLTeamService] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-10-17T17:49:44.738+05:30  INFO 7600 --- [IPLTeamService] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 149 ms. Found 1 JPA repository interface.
+2025-10-17T17:49:44.900+05:30  INFO 7600 --- [IPLTeamService] [main] o.s.cloud.context.scope.GenericScope     : BeanFactory id=1d560ee3-ce5c-3410-bdc5-a0f4ef8f7fa7
+2025-10-17T17:49:45.269+05:30  INFO 7600 --- [IPLTeamService] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8081 (http)
+2025-10-17T17:49:45.282+05:30  INFO 7600 --- [IPLTeamService] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-10-17T17:49:45.283+05:30  INFO 7600 --- [IPLTeamService] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.46]
+2025-10-17T17:49:45.360+05:30  INFO 7600 --- [IPLTeamService] [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-10-17T17:49:45.361+05:30  INFO 7600 --- [IPLTeamService] [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1759 ms
+2025-10-17T17:49:45.754+05:30  INFO 7600 --- [IPLTeamService] [main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-10-17T17:49:45.810+05:30  INFO 7600 --- [IPLTeamService] [main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.6.29.Final
+2025-10-17T17:49:45.845+05:30  INFO 7600 --- [IPLTeamService] [main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2025-10-17T17:49:46.131+05:30  INFO 7600 --- [IPLTeamService] [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-10-17T17:49:46.164+05:30  INFO 7600 --- [IPLTeamService] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2025-10-17T17:49:46.452+05:30  INFO 7600 --- [IPLTeamService] [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@2dec57c5
+2025-10-17T17:49:46.454+05:30  INFO 7600 --- [IPLTeamService] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2025-10-17T17:49:46.510+05:30  WARN 7600 --- [IPLTeamService] [main] org.hibernate.orm.deprecation            : HHH90000025: MySQL8Dialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2025-10-17T17:49:46.511+05:30  WARN 7600 --- [IPLTeamService] [main] org.hibernate.orm.deprecation            : HHH90000026: MySQL8Dialect has been deprecated; use org.hibernate.dialect.MySQLDialect instead
+2025-10-17T17:49:46.530+05:30  INFO 7600 --- [IPLTeamService] [main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 8.0
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2025-10-17T17:49:47.400+05:30  INFO 7600 --- [IPLTeamService] [main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-10-17T17:49:47.462+05:30  INFO 7600 --- [IPLTeamService] [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-10-17T17:49:47.900+05:30  WARN 7600 --- [IPLTeamService] [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-10-17T17:49:49.472+05:30  INFO 7600 --- [IPLTeamService] [main] DiscoveryClientOptionalArgsConfiguration : Eureka HTTP Client uses RestTemplate.
+2025-10-17T17:49:49.522+05:30  WARN 7600 --- [IPLTeamService] [main] iguration$LoadBalancerCaffeineWarnLogger : Spring Cloud LoadBalancer is currently working with the default cache. While this cache implementation is useful for development and tests, it's recommended to use Caffeine cache in production.You can switch to using Caffeine cache, by adding it and org.springframework.cache.caffeine.CaffeineCacheManager to the classpath.
+2025-10-17T17:49:49.533+05:30  INFO 7600 --- [IPLTeamService] [main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 17 endpoints beneath base path '/actuator'
+2025-10-17T17:49:49.674+05:30  INFO 7600 --- [IPLTeamService] [main] o.s.c.n.eureka.InstanceInfoFactory       : Setting initial instance status as: STARTING
+2025-10-17T17:49:49.709+05:30  INFO 7600 --- [IPLTeamService] [main] com.netflix.discovery.DiscoveryClient    : Initializing Eureka in region us-east-1
+2025-10-17T17:49:49.714+05:30  INFO 7600 --- [IPLTeamService] [main] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2025-10-17T17:49:49.728+05:30  INFO 7600 --- [IPLTeamService] [main] com.netflix.discovery.DiscoveryClient    : Disable delta property : false
+2025-10-17T17:49:49.729+05:30  INFO 7600 --- [IPLTeamService] [main] com.netflix.discovery.DiscoveryClient    : Single vip registry refresh property : null
+2025-10-17T17:49:49.729+05:30  INFO 7600 --- [IPLTeamService] [main] com.netflix.discovery.DiscoveryClient    : Force full registry fetch : false
+2025-10-17T17:49:49.729+05:30  INFO 7600 --- [IPLTeamService] [main] com.netflix.discovery.DiscoveryClient    : Application is null : false
+2025-10-17T17:49:49.730+05:30  INFO 7600 --- [IPLTeamService] [main] com.netflix.discovery.DiscoveryClient    : Registered Applications size is zero : true
+2025-10-17T17:49:49.730+05:30  INFO 7600 --- [IPLTeamService] [main] com.netflix.discovery.DiscoveryClient    : Application version is -1: true
+2025-10-17T17:49:49.730+05:30  INFO 7600 --- [IPLTeamService] [main] com.netflix.discovery.DiscoveryClient    : Getting all instance registry info from the eureka server
+2025-10-17T17:49:49.993+05:30  INFO 7600 --- [IPLTeamService] [main] com.netflix.discovery.DiscoveryClient    : The response status is 200
+2025-10-17T17:49:49.999+05:30  INFO 7600 --- [IPLTeamService] [main] com.netflix.discovery.DiscoveryClient    : Starting heartbeat executor: renew interval is: 30
+2025-10-17T17:49:50.003+05:30  INFO 7600 --- [IPLTeamService] [main] c.n.discovery.InstanceInfoReplicator     : InstanceInfoReplicator onDemand update allowed rate per min is 4
+2025-10-17T17:49:50.006+05:30  INFO 7600 --- [IPLTeamService] [main] com.netflix.discovery.DiscoveryClient    : Discovery Client initialized at timestamp 1760703590006 with initial instances count: 1
+2025-10-17T17:49:50.012+05:30  INFO 7600 --- [IPLTeamService] [main] o.s.c.n.e.s.EurekaServiceRegistry        : Registering application IPLTEAMSERVICE with eureka with status UP
+2025-10-17T17:49:50.015+05:30  INFO 7600 --- [IPLTeamService] [main] com.netflix.discovery.DiscoveryClient    : Saw local status change event StatusChangeEvent [timestamp=1760703590015, current=UP, previous=STARTING]
+2025-10-17T17:49:50.019+05:30  INFO 7600 --- [IPLTeamService] [DiscoveryClient-InstanceInfoReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_IPLTEAMSERVICE/IPLTeamService:1ca2e97920abe4abc3609b23335cd3e6: registering service...
+2025-10-17T17:49:50.075+05:30  INFO 7600 --- [IPLTeamService] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8081 (http) with context path '/'
+2025-10-17T17:49:50.079+05:30  INFO 7600 --- [IPLTeamService] [main] .s.c.n.e.s.EurekaAutoServiceRegistration : Updating port to 8081
+2025-10-17T17:49:50.102+05:30  INFO 7600 --- [IPLTeamService] [DiscoveryClient-InstanceInfoReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_IPLTEAMSERVICE/IPLTeamService:1ca2e97920abe4abc3609b23335cd3e6 - registration status: 204
+2025-10-17T17:49:50.537+05:30  INFO 7600 --- [IPLTeamService] [main] c.s.MinProject1IplTeamServiceApplication : Started MinProject1IplTeamServiceApplication in 9.187 seconds (process running for 11.588)
+2025-10-17T17:49:50.548+05:30  INFO 7600 --- [IPLTeamService] [main] c.s.MinProject1IplTeamServiceApplication : end of main()
+2025-10-17T17:49:50.578+05:30  INFO 7600 --- [IPLTeamService] [registrationTask1] .c.b.a.c.r.DefaultApplicationRegistrator : Application registered itself as 0b6377b94b87
+2025-10-17T17:49:51.156+05:30  INFO 7600 --- [IPLTeamService] [RMI TCP Connection(3)-127.0.0.1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-10-17T17:49:51.157+05:30  INFO 7600 --- [IPLTeamService] [RMI TCP Connection(3)-127.0.0.1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2025-10-17T17:49:51.159+05:30  INFO 7600 --- [IPLTeamService] [RMI TCP Connection(3)-127.0.0.1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 2 ms
+2025-10-17T17:50:34.337+05:30  INFO 7600 --- [IPLTeamService] [http-nio-8081-exec-1] com.sg.controller.TeamController         : TeamController.findTeamById()
+2025-10-17T17:50:52.594+05:30  INFO 7600 --- [IPLTeamService] [http-nio-8081-exec-2] com.sg.controller.TeamController         : TeamController.findTeamById()
+2025-10-17T17:51:03.274+05:30  INFO 7600 --- [IPLTeamService] [http-nio-8081-exec-3] com.sg.controller.TeamController         : TeamController.findTeamById()
+2025-10-17T17:51:24.317+05:30  INFO 7600 --- [IPLTeamService] [RMI TCP Connection(6)-127.0.0.1] inMXBeanRegistrar$SpringApplicationAdmin : Application shutdown requested.
+2025-10-17T17:51:24.318+05:30  INFO 7600 --- [IPLTeamService] [RMI TCP Connection(6)-127.0.0.1] o.s.c.n.e.s.EurekaServiceRegistry        : Unregistering application IPLTEAMSERVICE with eureka with status DOWN
+2025-10-17T17:51:24.318+05:30  INFO 7600 --- [IPLTeamService] [RMI TCP Connection(6)-127.0.0.1] com.netflix.discovery.DiscoveryClient    : Saw local status change event StatusChangeEvent [timestamp=1760703684318, current=DOWN, previous=UP]
+2025-10-17T17:51:24.318+05:30  INFO 7600 --- [IPLTeamService] [DiscoveryClient-InstanceInfoReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_IPLTEAMSERVICE/IPLTeamService:1ca2e97920abe4abc3609b23335cd3e6: registering service...
+2025-10-17T17:51:24.321+05:30  INFO 7600 --- [IPLTeamService] [RMI TCP Connection(6)-127.0.0.1] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
+2025-10-17T17:51:24.325+05:30  INFO 7600 --- [IPLTeamService] [DiscoveryClient-InstanceInfoReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_IPLTEAMSERVICE/IPLTeamService:1ca2e97920abe4abc3609b23335cd3e6 - registration status: 204
+2025-10-17T17:51:24.375+05:30  INFO 7600 --- [IPLTeamService] [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete
+2025-10-17T17:51:24.385+05:30  INFO 7600 --- [IPLTeamService] [RMI TCP Connection(6)-127.0.0.1] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-10-17T17:51:24.388+05:30  INFO 7600 --- [IPLTeamService] [RMI TCP Connection(6)-127.0.0.1] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2025-10-17T17:51:24.399+05:30  INFO 7600 --- [IPLTeamService] [RMI TCP Connection(6)-127.0.0.1] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2025-10-17T17:51:24.401+05:30  INFO 7600 --- [IPLTeamService] [RMI TCP Connection(6)-127.0.0.1] com.netflix.discovery.DiscoveryClient    : Shutting down DiscoveryClient ...
+2025-10-17T17:51:27.410+05:30  INFO 7600 --- [IPLTeamService] [RMI TCP Connection(6)-127.0.0.1] com.netflix.discovery.DiscoveryClient    : Unregistering ...
+2025-10-17T17:51:27.418+05:30  INFO 7600 --- [IPLTeamService] [RMI TCP Connection(6)-127.0.0.1] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_IPLTEAMSERVICE/IPLTeamService:1ca2e97920abe4abc3609b23335cd3e6 - deregister  status: 200
+2025-10-17T17:51:27.419+05:30  INFO 7600 --- [IPLTeamService] [RMI TCP Connection(6)-127.0.0.1] com.netflix.discovery.DiscoveryClient    : Completed shut down of DiscoveryClient
+2025-10-17T17:52:54.533+05:30  INFO 1400 --- [IPLTeamService] [main] c.s.MinProject1IplTeamServiceApplication : Starting MinProject1IplTeamServiceApplication using Java 17.0.6 with PID 1400 (C:\Microservices Workspace\MinProject-1-IPLTeamService\target\classes started by Y7335720 in C:\Microservices Workspace\MinProject-1-IPLTeamService)
+2025-10-17T17:52:54.534+05:30  INFO 1400 --- [IPLTeamService] [main] c.s.MinProject1IplTeamServiceApplication : No active profile set, falling back to 1 default profile: "default"
+2025-10-17T17:52:54.580+05:30  INFO 1400 --- [IPLTeamService] [main] o.s.c.c.c.ConfigServerConfigDataLoader   : Fetching config from server at : http://localhost:8888
+2025-10-17T17:52:54.581+05:30  INFO 1400 --- [IPLTeamService] [main] o.s.c.c.c.ConfigServerConfigDataLoader   : Located environment: name=IPLTeamService, profiles=[default], label=null, version=f11cc85f9250f058e48397802ed16b3f04698179, state=
+2025-10-17T17:52:56.204+05:30  INFO 1400 --- [IPLTeamService] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-10-17T17:52:56.441+05:30  INFO 1400 --- [IPLTeamService] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 220 ms. Found 1 JPA repository interface.
+2025-10-17T17:52:56.641+05:30  INFO 1400 --- [IPLTeamService] [main] o.s.cloud.context.scope.GenericScope     : BeanFactory id=1d560ee3-ce5c-3410-bdc5-a0f4ef8f7fa7
+2025-10-17T17:52:57.285+05:30  INFO 1400 --- [IPLTeamService] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8081 (http)
+2025-10-17T17:52:57.304+05:30  INFO 1400 --- [IPLTeamService] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-10-17T17:52:57.305+05:30  INFO 1400 --- [IPLTeamService] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.46]
+2025-10-17T17:52:57.446+05:30  INFO 1400 --- [IPLTeamService] [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-10-17T17:52:57.448+05:30  INFO 1400 --- [IPLTeamService] [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 2865 ms
+2025-10-17T17:52:58.129+05:30  INFO 1400 --- [IPLTeamService] [main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-10-17T17:52:58.208+05:30  INFO 1400 --- [IPLTeamService] [main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.6.29.Final
+2025-10-17T17:52:58.263+05:30  INFO 1400 --- [IPLTeamService] [main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2025-10-17T17:52:58.631+05:30  INFO 1400 --- [IPLTeamService] [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-10-17T17:52:58.666+05:30  INFO 1400 --- [IPLTeamService] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2025-10-17T17:52:58.977+05:30  INFO 1400 --- [IPLTeamService] [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@37816ea6
+2025-10-17T17:52:58.980+05:30  INFO 1400 --- [IPLTeamService] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2025-10-17T17:52:59.039+05:30  WARN 1400 --- [IPLTeamService] [main] org.hibernate.orm.deprecation            : HHH90000025: MySQL8Dialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2025-10-17T17:52:59.040+05:30  WARN 1400 --- [IPLTeamService] [main] org.hibernate.orm.deprecation            : HHH90000026: MySQL8Dialect has been deprecated; use org.hibernate.dialect.MySQLDialect instead
+2025-10-17T17:52:59.061+05:30  INFO 1400 --- [IPLTeamService] [main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 8.0
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2025-10-17T17:52:59.945+05:30  INFO 1400 --- [IPLTeamService] [main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-10-17T17:53:00.008+05:30  INFO 1400 --- [IPLTeamService] [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-10-17T17:53:00.358+05:30  WARN 1400 --- [IPLTeamService] [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-10-17T17:53:01.786+05:30  INFO 1400 --- [IPLTeamService] [main] DiscoveryClientOptionalArgsConfiguration : Eureka HTTP Client uses RestTemplate.
+2025-10-17T17:53:01.825+05:30  WARN 1400 --- [IPLTeamService] [main] iguration$LoadBalancerCaffeineWarnLogger : Spring Cloud LoadBalancer is currently working with the default cache. While this cache implementation is useful for development and tests, it's recommended to use Caffeine cache in production.You can switch to using Caffeine cache, by adding it and org.springframework.cache.caffeine.CaffeineCacheManager to the classpath.
+2025-10-17T17:53:01.832+05:30  INFO 1400 --- [IPLTeamService] [main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 17 endpoints beneath base path '/actuator'
+2025-10-17T17:53:01.947+05:30  INFO 1400 --- [IPLTeamService] [main] o.s.c.n.eureka.InstanceInfoFactory       : Setting initial instance status as: STARTING
+2025-10-17T17:53:01.973+05:30  INFO 1400 --- [IPLTeamService] [main] com.netflix.discovery.DiscoveryClient    : Initializing Eureka in region us-east-1
+2025-10-17T17:53:01.977+05:30  INFO 1400 --- [IPLTeamService] [main] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2025-10-17T17:53:01.987+05:30  INFO 1400 --- [IPLTeamService] [main] com.netflix.discovery.DiscoveryClient    : Disable delta property : false
+2025-10-17T17:53:01.988+05:30  INFO 1400 --- [IPLTeamService] [main] com.netflix.discovery.DiscoveryClient    : Single vip registry refresh property : null
+2025-10-17T17:53:01.988+05:30  INFO 1400 --- [IPLTeamService] [main] com.netflix.discovery.DiscoveryClient    : Force full registry fetch : false
+2025-10-17T17:53:01.988+05:30  INFO 1400 --- [IPLTeamService] [main] com.netflix.discovery.DiscoveryClient    : Application is null : false
+2025-10-17T17:53:01.988+05:30  INFO 1400 --- [IPLTeamService] [main] com.netflix.discovery.DiscoveryClient    : Registered Applications size is zero : true
+2025-10-17T17:53:01.988+05:30  INFO 1400 --- [IPLTeamService] [main] com.netflix.discovery.DiscoveryClient    : Application version is -1: true
+2025-10-17T17:53:01.989+05:30  INFO 1400 --- [IPLTeamService] [main] com.netflix.discovery.DiscoveryClient    : Getting all instance registry info from the eureka server
+2025-10-17T17:53:02.191+05:30  INFO 1400 --- [IPLTeamService] [main] com.netflix.discovery.DiscoveryClient    : The response status is 200
+2025-10-17T17:53:02.193+05:30  INFO 1400 --- [IPLTeamService] [main] com.netflix.discovery.DiscoveryClient    : Starting heartbeat executor: renew interval is: 30
+2025-10-17T17:53:02.196+05:30  INFO 1400 --- [IPLTeamService] [main] c.n.discovery.InstanceInfoReplicator     : InstanceInfoReplicator onDemand update allowed rate per min is 4
+2025-10-17T17:53:02.197+05:30  INFO 1400 --- [IPLTeamService] [main] com.netflix.discovery.DiscoveryClient    : Discovery Client initialized at timestamp 1760703782197 with initial instances count: 1
+2025-10-17T17:53:02.203+05:30  INFO 1400 --- [IPLTeamService] [main] o.s.c.n.e.s.EurekaServiceRegistry        : Registering application IPLTEAMSERVICE with eureka with status UP
+2025-10-17T17:53:02.205+05:30  INFO 1400 --- [IPLTeamService] [main] com.netflix.discovery.DiscoveryClient    : Saw local status change event StatusChangeEvent [timestamp=1760703782205, current=UP, previous=STARTING]
+2025-10-17T17:53:02.207+05:30  INFO 1400 --- [IPLTeamService] [DiscoveryClient-InstanceInfoReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_IPLTEAMSERVICE/IPLTeamService:c69e4573406cdc3143dd62287bad4769: registering service...
+2025-10-17T17:53:02.247+05:30  INFO 1400 --- [IPLTeamService] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8081 (http) with context path '/'
+2025-10-17T17:53:02.249+05:30  INFO 1400 --- [IPLTeamService] [main] .s.c.n.e.s.EurekaAutoServiceRegistration : Updating port to 8081
+2025-10-17T17:53:02.271+05:30  INFO 1400 --- [IPLTeamService] [DiscoveryClient-InstanceInfoReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_IPLTEAMSERVICE/IPLTeamService:c69e4573406cdc3143dd62287bad4769 - registration status: 204
+2025-10-17T17:53:02.704+05:30  INFO 1400 --- [IPLTeamService] [main] c.s.MinProject1IplTeamServiceApplication : Started MinProject1IplTeamServiceApplication in 10.017 seconds (process running for 10.859)
+2025-10-17T17:53:02.717+05:30  INFO 1400 --- [IPLTeamService] [main] c.s.MinProject1IplTeamServiceApplication : end of main()
+2025-10-17T17:53:02.749+05:30  INFO 1400 --- [IPLTeamService] [registrationTask1] .c.b.a.c.r.DefaultApplicationRegistrator : Application registered itself as 0b6377b94b87
+2025-10-17T17:53:02.962+05:30  INFO 1400 --- [IPLTeamService] [RMI TCP Connection(3)-127.0.0.1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-10-17T17:53:02.963+05:30  INFO 1400 --- [IPLTeamService] [RMI TCP Connection(3)-127.0.0.1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2025-10-17T17:53:02.964+05:30  INFO 1400 --- [IPLTeamService] [RMI TCP Connection(3)-127.0.0.1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
+2025-10-17T17:54:11.534+05:30  INFO 1400 --- [IPLTeamService] [http-nio-8081-exec-1] com.sg.controller.TeamController         : TeamController.findTeamById()
+2025-10-17T17:54:28.428+05:30  INFO 1400 --- [IPLTeamService] [http-nio-8081-exec-2] com.sg.controller.TeamController         : TeamController.findTeamById()
+2025-10-17T17:54:47.599+05:30  INFO 1400 --- [IPLTeamService] [RMI TCP Connection(6)-127.0.0.1] inMXBeanRegistrar$SpringApplicationAdmin : Application shutdown requested.
+2025-10-17T17:54:47.601+05:30  INFO 1400 --- [IPLTeamService] [RMI TCP Connection(6)-127.0.0.1] o.s.c.n.e.s.EurekaServiceRegistry        : Unregistering application IPLTEAMSERVICE with eureka with status DOWN
+2025-10-17T17:54:47.601+05:30  INFO 1400 --- [IPLTeamService] [RMI TCP Connection(6)-127.0.0.1] com.netflix.discovery.DiscoveryClient    : Saw local status change event StatusChangeEvent [timestamp=1760703887601, current=DOWN, previous=UP]
+2025-10-17T17:54:47.607+05:30  INFO 1400 --- [IPLTeamService] [RMI TCP Connection(6)-127.0.0.1] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
+2025-10-17T17:54:47.609+05:30  INFO 1400 --- [IPLTeamService] [DiscoveryClient-InstanceInfoReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_IPLTEAMSERVICE/IPLTeamService:c69e4573406cdc3143dd62287bad4769: registering service...
+2025-10-17T17:54:47.622+05:30  INFO 1400 --- [IPLTeamService] [DiscoveryClient-InstanceInfoReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_IPLTEAMSERVICE/IPLTeamService:c69e4573406cdc3143dd62287bad4769 - registration status: 204
+2025-10-17T17:54:47.786+05:30  INFO 1400 --- [IPLTeamService] [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete
+2025-10-17T17:54:47.803+05:30  INFO 1400 --- [IPLTeamService] [RMI TCP Connection(6)-127.0.0.1] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-10-17T17:54:47.808+05:30  INFO 1400 --- [IPLTeamService] [RMI TCP Connection(6)-127.0.0.1] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2025-10-17T17:54:47.825+05:30  INFO 1400 --- [IPLTeamService] [RMI TCP Connection(6)-127.0.0.1] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2025-10-17T17:54:47.828+05:30  INFO 1400 --- [IPLTeamService] [RMI TCP Connection(6)-127.0.0.1] com.netflix.discovery.DiscoveryClient    : Shutting down DiscoveryClient ...
+2025-10-17T17:54:50.839+05:30  INFO 1400 --- [IPLTeamService] [RMI TCP Connection(6)-127.0.0.1] com.netflix.discovery.DiscoveryClient    : Unregistering ...
+2025-10-17T17:54:50.855+05:30  INFO 1400 --- [IPLTeamService] [RMI TCP Connection(6)-127.0.0.1] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_IPLTEAMSERVICE/IPLTeamService:c69e4573406cdc3143dd62287bad4769 - deregister  status: 200
+2025-10-17T17:54:50.856+05:30  INFO 1400 --- [IPLTeamService] [RMI TCP Connection(6)-127.0.0.1] com.netflix.discovery.DiscoveryClient    : Completed shut down of DiscoveryClient
